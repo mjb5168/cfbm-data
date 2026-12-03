@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "scrapedAt": "2026-11-29T15:39:33.330Z",
-  "oddsUpdatedAt": "2026-11-29T15:40:19.145Z",
+  "scrapedAt": "2026-12-03T11:13:09.793Z",
+  "oddsUpdatedAt": "2026-12-03T11:16:45.831Z",
   "weeks": [
     {
       "week": 1,
@@ -2353,12 +2353,12 @@
               "awaySpread": -3.5
             },
             "moneyline": {
-              "home": 122,
-              "away": -146
+              "home": 126,
+              "away": -150
             },
-            "overUnder": 58.5,
+            "overUnder": 56.5,
             "source": "FanDuel",
-            "fetchedAt": "2026-11-29T15:39:33.188Z"
+            "fetchedAt": "2026-12-03T11:13:09.421Z"
           },
           "score": {
             "homeScore": 20,
@@ -14736,12 +14736,12 @@
               "awaySpread": 2.5
             },
             "moneyline": {
-              "home": -142,
-              "away": 120
+              "home": -135,
+              "away": 114
             },
-            "overUnder": 60.5,
+            "overUnder": 61.5,
             "source": "DraftKings",
-            "fetchedAt": "2026-11-29T15:40:19.042Z"
+            "fetchedAt": "2026-12-03T11:16:45.602Z"
           }
         },
         {
@@ -14778,12 +14778,12 @@
               "awaySpread": 3.5
             },
             "moneyline": {
-              "home": -146,
-              "away": 122
+              "home": -150,
+              "away": 126
             },
-            "overUnder": 58.5,
+            "overUnder": 56.5,
             "source": "FanDuel",
-            "fetchedAt": "2026-11-29T15:40:19.042Z"
+            "fetchedAt": "2026-12-03T11:16:45.602Z"
           }
         },
         {
@@ -14806,38 +14806,38 @@
           "homeTeamId": "georgia",
           "odds": {
             "spread": {
-              "homeSpread": -9.5,
-              "awaySpread": 9.5
+              "homeSpread": -8.5,
+              "awaySpread": 8.5
             },
             "moneyline": {
-              "home": -305,
-              "away": 245
+              "home": -345,
+              "away": 275
             },
-            "overUnder": 44.5,
+            "overUnder": 43.5,
             "source": "DraftKings",
-            "fetchedAt": "2026-11-29T15:40:19.042Z"
+            "fetchedAt": "2026-12-03T11:16:45.602Z"
           }
         },
         {
           "date": "Saturday, December 5, 2026",
-          "awayTeam": "Indiana",
-          "awayTeamAbbrev": "IU",
-          "homeTeam": "UCLA",
-          "homeTeamAbbrev": "UCLA",
-          "awayTeamId": "indiana",
-          "homeTeamId": "ucla",
+          "awayTeam": "UCLA",
+          "awayTeamAbbrev": "UCLA",
+          "homeTeam": "Indiana",
+          "homeTeamAbbrev": "IU",
+          "awayTeamId": "ucla",
+          "homeTeamId": "indiana",
           "odds": {
             "spread": {
-              "homeSpread": 13.5,
-              "awaySpread": -13.5
+              "homeSpread": -14,
+              "awaySpread": 14
             },
             "moneyline": {
-              "home": 390,
-              "away": -520
+              "home": -650,
+              "away": 470
             },
-            "overUnder": 39.5,
+            "overUnder": 38.5,
             "source": "DraftKings",
-            "fetchedAt": "2026-11-29T15:40:19.042Z"
+            "fetchedAt": "2026-12-03T11:16:45.602Z"
           }
         },
         {
@@ -17096,12 +17096,12 @@
             "awaySpread": 2.5
           },
           "moneyline": {
-            "home": -142,
-            "away": 120
+            "home": -135,
+            "away": 114
           },
-          "overUnder": 60.5,
+          "overUnder": 61.5,
           "source": "DraftKings",
-          "fetchedAt": "2026-11-29T15:40:19.042Z"
+          "fetchedAt": "2026-12-03T11:16:45.602Z"
         }
       }
     ],
@@ -17991,12 +17991,12 @@
             "awaySpread": -3.5
           },
           "moneyline": {
-            "home": 122,
-            "away": -146
+            "home": 126,
+            "away": -150
           },
-          "overUnder": 58.5,
+          "overUnder": 56.5,
           "source": "FanDuel",
-          "fetchedAt": "2026-11-29T15:39:33.188Z"
+          "fetchedAt": "2026-12-03T11:13:09.421Z"
         },
         "score": {
           "homeScore": 20,
@@ -18234,12 +18234,12 @@
             "awaySpread": 3.5
           },
           "moneyline": {
-            "home": -146,
-            "away": 122
+            "home": -150,
+            "away": 126
           },
-          "overUnder": 58.5,
+          "overUnder": 56.5,
           "source": "FanDuel",
-          "fetchedAt": "2026-11-29T15:40:19.042Z"
+          "fetchedAt": "2026-12-03T11:16:45.602Z"
         }
       }
     ],
@@ -19440,12 +19440,12 @@
             "awaySpread": -3.5
           },
           "moneyline": {
-            "home": 122,
-            "away": -146
+            "home": 126,
+            "away": -150
           },
-          "overUnder": 58.5,
+          "overUnder": 56.5,
           "source": "FanDuel",
-          "fetchedAt": "2026-11-29T15:39:33.188Z"
+          "fetchedAt": "2026-12-03T11:13:09.421Z"
         },
         "score": {
           "homeScore": 20,
@@ -19683,12 +19683,12 @@
             "awaySpread": 3.5
           },
           "moneyline": {
-            "home": -146,
-            "away": 122
+            "home": -150,
+            "away": 126
           },
-          "overUnder": 58.5,
+          "overUnder": 56.5,
           "source": "FanDuel",
-          "fetchedAt": "2026-11-29T15:40:19.042Z"
+          "fetchedAt": "2026-12-03T11:16:45.602Z"
         }
       }
     ],
@@ -21671,16 +21671,16 @@
         "homeAway": "home",
         "odds": {
           "spread": {
-            "homeSpread": -9.5,
-            "awaySpread": 9.5
+            "homeSpread": -8.5,
+            "awaySpread": 8.5
           },
           "moneyline": {
-            "home": -305,
-            "away": 245
+            "home": -345,
+            "away": 275
           },
-          "overUnder": 44.5,
+          "overUnder": 43.5,
           "source": "DraftKings",
-          "fetchedAt": "2026-11-29T15:40:19.042Z"
+          "fetchedAt": "2026-12-03T11:16:45.602Z"
         }
       }
     ],
@@ -21972,16 +21972,16 @@
         "homeAway": "away",
         "odds": {
           "spread": {
-            "homeSpread": -9.5,
-            "awaySpread": 9.5
+            "homeSpread": -8.5,
+            "awaySpread": 8.5
           },
           "moneyline": {
-            "home": -305,
-            "away": 245
+            "home": -345,
+            "away": 275
           },
-          "overUnder": 44.5,
+          "overUnder": 43.5,
           "source": "DraftKings",
-          "fetchedAt": "2026-11-29T15:40:19.042Z"
+          "fetchedAt": "2026-12-03T11:16:45.602Z"
         }
       }
     ],
@@ -22253,19 +22253,19 @@
         "opponent": "UCLA",
         "opponentAbbrev": "UCLA",
         "opponentId": "ucla",
-        "homeAway": "away",
+        "homeAway": "home",
         "odds": {
           "spread": {
-            "homeSpread": 13.5,
-            "awaySpread": -13.5
+            "homeSpread": -14,
+            "awaySpread": 14
           },
           "moneyline": {
-            "home": 390,
-            "away": -520
+            "home": -650,
+            "away": 470
           },
-          "overUnder": 39.5,
+          "overUnder": 38.5,
           "source": "DraftKings",
-          "fetchedAt": "2026-11-29T15:40:19.042Z"
+          "fetchedAt": "2026-12-03T11:16:45.602Z"
         }
       }
     ],
@@ -23382,12 +23382,12 @@
             "awaySpread": 2.5
           },
           "moneyline": {
-            "home": -142,
-            "away": 120
+            "home": -135,
+            "away": 114
           },
-          "overUnder": 60.5,
+          "overUnder": 61.5,
           "source": "DraftKings",
-          "fetchedAt": "2026-11-29T15:40:19.042Z"
+          "fetchedAt": "2026-12-03T11:16:45.602Z"
         }
       }
     ],
@@ -31991,19 +31991,19 @@
         "opponent": "Indiana",
         "opponentAbbrev": "IU",
         "opponentId": "indiana",
-        "homeAway": "home",
+        "homeAway": "away",
         "odds": {
           "spread": {
-            "homeSpread": 13.5,
-            "awaySpread": -13.5
+            "homeSpread": -14,
+            "awaySpread": 14
           },
           "moneyline": {
-            "home": 390,
-            "away": -520
+            "home": -650,
+            "away": 470
           },
-          "overUnder": 39.5,
+          "overUnder": 38.5,
           "source": "DraftKings",
-          "fetchedAt": "2026-11-29T15:40:19.042Z"
+          "fetchedAt": "2026-12-03T11:16:45.602Z"
         }
       }
     ],
@@ -33959,6 +33959,5 @@
         }
       }
     ]
-  },
-  "scoresUpdatedAt": "2026-11-29T15:40:18.484Z"
+  }
 }
