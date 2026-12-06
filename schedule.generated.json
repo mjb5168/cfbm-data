@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "scrapedAt": "2026-12-03T11:13:09.793Z",
-  "oddsUpdatedAt": "2026-12-03T11:16:45.831Z",
+  "scrapedAt": "2026-12-06T15:05:44.263Z",
+  "oddsUpdatedAt": "2026-12-06T15:06:45.370Z",
   "weeks": [
     {
       "week": 1,
@@ -14704,6 +14704,33 @@
       "games": [
         {
           "date": "Friday, December 4, 2026",
+          "awayTeam": "Texas Tech",
+          "awayTeamAbbrev": "TTU",
+          "homeTeam": "Utah",
+          "homeTeamAbbrev": "UTAH",
+          "awayTeamId": "texas-tech",
+          "homeTeamId": "utah",
+          "odds": {
+            "spread": {
+              "homeSpread": -2.5,
+              "awaySpread": 2.5
+            },
+            "moneyline": {
+              "home": -135,
+              "away": 114
+            },
+            "overUnder": 61.5,
+            "source": "DraftKings",
+            "fetchedAt": "2026-12-03T11:16:45.602Z"
+          },
+          "score": {
+            "homeScore": 34,
+            "awayScore": 33,
+            "status": "final"
+          }
+        },
+        {
+          "date": "Friday, December 4, 2026",
           "awayTeam": "Jacksonville State",
           "awayTeamAbbrev": null,
           "homeTeam": "Liberty",
@@ -14724,28 +14751,6 @@
         },
         {
           "date": "Friday, December 4, 2026",
-          "awayTeam": "Texas Tech",
-          "awayTeamAbbrev": "TTU",
-          "homeTeam": "Utah",
-          "homeTeamAbbrev": "UTAH",
-          "awayTeamId": "texas-tech",
-          "homeTeamId": "utah",
-          "odds": {
-            "spread": {
-              "homeSpread": -2.5,
-              "awaySpread": 2.5
-            },
-            "moneyline": {
-              "home": -135,
-              "away": 114
-            },
-            "overUnder": 61.5,
-            "source": "DraftKings",
-            "fetchedAt": "2026-12-03T11:16:45.602Z"
-          }
-        },
-        {
-          "date": "Friday, December 4, 2026",
           "awayTeam": "San Diego State",
           "awayTeamAbbrev": null,
           "homeTeam": "Boise State",
@@ -14759,38 +14764,6 @@
           "awayTeam": "North Dakota State",
           "awayTeamAbbrev": null,
           "homeTeam": "New Mexico",
-          "homeTeamAbbrev": null,
-          "awayTeamId": null,
-          "homeTeamId": null,
-          "odds": null
-        },
-        {
-          "date": "Saturday, December 5, 2026",
-          "awayTeam": "Wake Forest",
-          "awayTeamAbbrev": "WAKE",
-          "homeTeam": "Miami (FL)",
-          "homeTeamAbbrev": "MIA",
-          "awayTeamId": "wake-forest",
-          "homeTeamId": "miami-fl",
-          "odds": {
-            "spread": {
-              "homeSpread": -3.5,
-              "awaySpread": 3.5
-            },
-            "moneyline": {
-              "home": -150,
-              "away": 126
-            },
-            "overUnder": 56.5,
-            "source": "FanDuel",
-            "fetchedAt": "2026-12-03T11:16:45.602Z"
-          }
-        },
-        {
-          "date": "Saturday, December 5, 2026",
-          "awayTeam": "Toledo",
-          "awayTeamAbbrev": null,
-          "homeTeam": "Buffalo",
           "homeTeamAbbrev": null,
           "awayTeamId": null,
           "homeTeamId": null,
@@ -14816,6 +14789,38 @@
             "overUnder": 43.5,
             "source": "DraftKings",
             "fetchedAt": "2026-12-03T11:16:45.602Z"
+          },
+          "score": {
+            "homeScore": 34,
+            "awayScore": 17,
+            "status": "final"
+          }
+        },
+        {
+          "date": "Saturday, December 5, 2026",
+          "awayTeam": "Wake Forest",
+          "awayTeamAbbrev": "WAKE",
+          "homeTeam": "Miami (FL)",
+          "homeTeamAbbrev": "MIA",
+          "awayTeamId": "wake-forest",
+          "homeTeamId": "miami-fl",
+          "odds": {
+            "spread": {
+              "homeSpread": -3.5,
+              "awaySpread": 3.5
+            },
+            "moneyline": {
+              "home": -150,
+              "away": 126
+            },
+            "overUnder": 56.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-03T11:16:45.602Z"
+          },
+          "score": {
+            "homeScore": 31,
+            "awayScore": 34,
+            "status": "final"
           }
         },
         {
@@ -14838,7 +14843,22 @@
             "overUnder": 38.5,
             "source": "DraftKings",
             "fetchedAt": "2026-12-03T11:16:45.602Z"
+          },
+          "score": {
+            "homeScore": 31,
+            "awayScore": 21,
+            "status": "final"
           }
+        },
+        {
+          "date": "Saturday, December 5, 2026",
+          "awayTeam": "Toledo",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Buffalo",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null
         },
         {
           "date": "Saturday, December 5, 2026",
@@ -17102,6 +17122,11 @@
           "overUnder": 61.5,
           "source": "DraftKings",
           "fetchedAt": "2026-12-03T11:16:45.602Z"
+        },
+        "score": {
+          "homeScore": 34,
+          "awayScore": 33,
+          "status": "final"
         }
       }
     ],
@@ -18240,6 +18265,11 @@
           "overUnder": 56.5,
           "source": "FanDuel",
           "fetchedAt": "2026-12-03T11:16:45.602Z"
+        },
+        "score": {
+          "homeScore": 31,
+          "awayScore": 34,
+          "status": "final"
         }
       }
     ],
@@ -19689,6 +19719,11 @@
           "overUnder": 56.5,
           "source": "FanDuel",
           "fetchedAt": "2026-12-03T11:16:45.602Z"
+        },
+        "score": {
+          "homeScore": 31,
+          "awayScore": 34,
+          "status": "final"
         }
       }
     ],
@@ -21681,6 +21716,11 @@
           "overUnder": 43.5,
           "source": "DraftKings",
           "fetchedAt": "2026-12-03T11:16:45.602Z"
+        },
+        "score": {
+          "homeScore": 34,
+          "awayScore": 17,
+          "status": "final"
         }
       }
     ],
@@ -21982,6 +22022,11 @@
           "overUnder": 43.5,
           "source": "DraftKings",
           "fetchedAt": "2026-12-03T11:16:45.602Z"
+        },
+        "score": {
+          "homeScore": 34,
+          "awayScore": 17,
+          "status": "final"
         }
       }
     ],
@@ -22266,6 +22311,11 @@
           "overUnder": 38.5,
           "source": "DraftKings",
           "fetchedAt": "2026-12-03T11:16:45.602Z"
+        },
+        "score": {
+          "homeScore": 31,
+          "awayScore": 21,
+          "status": "final"
         }
       }
     ],
@@ -23388,6 +23438,11 @@
           "overUnder": 61.5,
           "source": "DraftKings",
           "fetchedAt": "2026-12-03T11:16:45.602Z"
+        },
+        "score": {
+          "homeScore": 34,
+          "awayScore": 33,
+          "status": "final"
         }
       }
     ],
@@ -32004,6 +32059,11 @@
           "overUnder": 38.5,
           "source": "DraftKings",
           "fetchedAt": "2026-12-03T11:16:45.602Z"
+        },
+        "score": {
+          "homeScore": 31,
+          "awayScore": 21,
+          "status": "final"
         }
       }
     ],
@@ -33959,5 +34019,6 @@
         }
       }
     ]
-  }
+  },
+  "scoresUpdatedAt": "2026-12-06T15:06:35.762Z"
 }

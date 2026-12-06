@@ -1,31 +1,31 @@
 {
   "model": "v1-70/30",
-  "updatedAt": "2026-11-29T15:40:18.774Z",
-  "gradedGames": 333,
+  "updatedAt": "2026-12-06T15:06:38.299Z",
+  "gradedGames": 337,
   "straightUp": {
     "wins": 201,
-    "losses": 132
+    "losses": 136
   },
   "marketFavoriteBaseline": {
-    "wins": 224,
-    "losses": 109
+    "wins": 227,
+    "losses": 110
   },
   "upsetWatch": {
-    "flagged": 99,
+    "flagged": 102,
     "hits": 38
   },
   "unflaggedUpsetBaseRate": {
-    "underdogWins": 71,
-    "games": 234
+    "underdogWins": 72,
+    "games": 235
   },
   "againstTheSpread": {
-    "wins": 166,
-    "losses": 166,
+    "wins": 168,
+    "losses": 168,
     "pushes": 1
   },
   "upsetWatchAgainstTheSpread": {
-    "wins": 51,
-    "losses": 47,
+    "wins": 53,
+    "losses": 48,
     "pushes": 1
   },
   "weekly": [
@@ -132,9 +132,81 @@
       "atsWins": 18,
       "atsLosses": 16,
       "atsPushes": 0
+    },
+    {
+      "week": 14,
+      "wins": 0,
+      "losses": 4,
+      "atsWins": 2,
+      "atsLosses": 2,
+      "atsPushes": 0
     }
   ],
   "games": [
+    {
+      "season": 2026,
+      "week": 14,
+      "awayTeam": "Texas Tech",
+      "awayAbbrev": "TTU",
+      "homeTeam": "Utah",
+      "homeAbbrev": "UTAH",
+      "compositePick": "Texas Tech",
+      "upsetWatch": true,
+      "awayScore": 33,
+      "homeScore": 34,
+      "pickCorrect": false,
+      "upsetOccurred": false,
+      "homeSpread": -2.5,
+      "pickAts": "cover"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "awayTeam": "Wake Forest",
+      "awayAbbrev": "WAKE",
+      "homeTeam": "Miami (FL)",
+      "homeAbbrev": "MIA",
+      "compositePick": "Miami (FL)",
+      "upsetWatch": false,
+      "awayScore": 34,
+      "homeScore": 31,
+      "pickCorrect": false,
+      "upsetOccurred": true,
+      "homeSpread": -3.5,
+      "pickAts": "miss"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "awayTeam": "Texas",
+      "awayAbbrev": "TEX",
+      "homeTeam": "Georgia",
+      "homeAbbrev": "UGA",
+      "compositePick": "Texas",
+      "upsetWatch": true,
+      "awayScore": 17,
+      "homeScore": 34,
+      "pickCorrect": false,
+      "upsetOccurred": false,
+      "homeSpread": -8.5,
+      "pickAts": "miss"
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "awayTeam": "UCLA",
+      "awayAbbrev": "UCLA",
+      "homeTeam": "Indiana",
+      "homeAbbrev": "IU",
+      "compositePick": "UCLA",
+      "upsetWatch": true,
+      "awayScore": 21,
+      "homeScore": 31,
+      "pickCorrect": false,
+      "upsetOccurred": false,
+      "homeSpread": -14,
+      "pickAts": "cover"
+    },
     {
       "season": 2026,
       "week": 13,
