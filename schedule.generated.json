@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "scrapedAt": "2026-12-06T15:05:44.263Z",
-  "oddsUpdatedAt": "2026-12-06T15:06:45.370Z",
+  "scrapedAt": "2026-12-09T02:45:46.247Z",
+  "oddsUpdatedAt": "2026-12-09T02:45:46.247Z",
   "weeks": [
     {
       "week": 1,
@@ -14712,16 +14712,16 @@
           "homeTeamId": "utah",
           "odds": {
             "spread": {
-              "homeSpread": -2.5,
-              "awaySpread": 2.5
+              "homeSpread": -1.5,
+              "awaySpread": 1.5
             },
             "moneyline": {
-              "home": -135,
-              "away": 114
+              "home": -125,
+              "away": 105
             },
             "overUnder": 61.5,
             "source": "DraftKings",
-            "fetchedAt": "2026-12-03T11:16:45.602Z"
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
           },
           "score": {
             "homeScore": 34,
@@ -14884,6 +14884,951 @@
           "awayTeamId": null,
           "homeTeamId": null,
           "odds": null
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "postseason": true,
+      "label": "CFP First Round & Bowls",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-23",
+      "games": [
+        {
+          "date": "Saturday, December 12, 2026",
+          "awayTeam": "Prairie View A&M",
+          "awayTeamAbbrev": null,
+          "homeTeam": "South Carolina State",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Cricket Celebration Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Mercedes-Benz Stadium"
+        },
+        {
+          "date": "Tuesday, December 15, 2026",
+          "awayTeam": "Kennesaw State",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Tulsa",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "IS4S Salute to Veterans Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Cramton Bowl"
+        },
+        {
+          "date": "Tuesday, December 15, 2026",
+          "awayTeam": "Buffalo",
+          "awayTeamAbbrev": null,
+          "homeTeam": "North Texas",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Frisco Football Classic",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Ford Center At The Star"
+        },
+        {
+          "date": "Wednesday, December 16, 2026",
+          "awayTeam": "South Alabama",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Fresno State",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "TransPerfect San Juan Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Hiram Bithorn Stadium"
+        },
+        {
+          "date": "Friday, December 18, 2026",
+          "awayTeam": "UConn",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Florida Atlantic",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "CURE Auto Insurance Boca Raton Bowl",
+          "playoffRound": null,
+          "neutralSite": false,
+          "venue": "Flagler Credit Union Stadium"
+        },
+        {
+          "date": "Friday, December 18, 2026",
+          "awayTeam": "Cincinnati",
+          "awayTeamAbbrev": "CIN",
+          "homeTeam": "Alabama",
+          "homeTeamAbbrev": "ALA",
+          "awayTeamId": "cincinnati",
+          "homeTeamId": "alabama",
+          "odds": {
+            "spread": {
+              "homeSpread": -13.5,
+              "awaySpread": 13.5
+            },
+            "moneyline": {
+              "home": -550,
+              "away": 420
+            },
+            "overUnder": 54.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Union Home Mortgage Gasparilla Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Raymond James Stadium"
+        },
+        {
+          "date": "Friday, December 18, 2026",
+          "awayTeam": "Indiana",
+          "awayTeamAbbrev": "IU",
+          "homeTeam": "BYU",
+          "homeTeamAbbrev": "BYU",
+          "awayTeamId": "indiana",
+          "homeTeamId": "byu",
+          "odds": {
+            "spread": {
+              "homeSpread": -1.5,
+              "awaySpread": 1.5
+            },
+            "moneyline": {
+              "home": -126,
+              "away": 106
+            },
+            "overUnder": 43.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "College Football Playoff First Round Game",
+          "playoffRound": "First Round",
+          "neutralSite": false,
+          "venue": "LaVell Edwards Stadium"
+        },
+        {
+          "date": "Saturday, December 19, 2026",
+          "awayTeam": "Iowa",
+          "awayTeamAbbrev": "IOWA",
+          "homeTeam": "Tennessee",
+          "homeTeamAbbrev": "TENN",
+          "awayTeamId": "iowa",
+          "homeTeamId": "tennessee",
+          "odds": {
+            "spread": {
+              "homeSpread": -4.5,
+              "awaySpread": 4.5
+            },
+            "moneyline": {
+              "home": -194,
+              "away": 162
+            },
+            "overUnder": 37.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "College Football Playoff First Round Game",
+          "playoffRound": "First Round",
+          "neutralSite": false,
+          "venue": "Neyland Stadium"
+        },
+        {
+          "date": "Saturday, December 19, 2026",
+          "awayTeam": "Boise State",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Texas",
+          "homeTeamAbbrev": "TEX",
+          "awayTeamId": null,
+          "homeTeamId": "texas",
+          "odds": null,
+          "title": "College Football Playoff First Round Game",
+          "playoffRound": "First Round",
+          "neutralSite": false,
+          "venue": "DKR-Texas Memorial Stadium"
+        },
+        {
+          "date": "Saturday, December 19, 2026",
+          "awayTeam": "Texas Tech",
+          "awayTeamAbbrev": "TTU",
+          "homeTeam": "Miami (FL)",
+          "homeTeamAbbrev": "MIA",
+          "awayTeamId": "texas-tech",
+          "homeTeamId": "miami-fl",
+          "odds": {
+            "spread": {
+              "homeSpread": -7,
+              "awaySpread": 7
+            },
+            "moneyline": {
+              "home": -265,
+              "away": 215
+            },
+            "overUnder": 64.5,
+            "source": "DraftKings",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "College Football Playoff First Round Game",
+          "playoffRound": "First Round",
+          "neutralSite": false,
+          "venue": "Hard Rock Stadium"
+        },
+        {
+          "date": "Monday, December 21, 2026",
+          "awayTeam": "App State",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Middle Tennessee",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Myrtle Beach Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Brooks Stadium (SC)"
+        },
+        {
+          "date": "Monday, December 21, 2026",
+          "awayTeam": "Western Michigan",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Texas State",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Famous Idaho Potato Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Albertsons Stadium"
+        },
+        {
+          "date": "Tuesday, December 22, 2026",
+          "awayTeam": "Delaware",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Miami (OH)",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Sanders Grossman Law Puerto Rico Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Juan Ramón Loubriel Stadium"
+        },
+        {
+          "date": "Tuesday, December 22, 2026",
+          "awayTeam": "Toledo",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Georgia Southern",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "StaffDNA Cure Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Acrisure Bounce House"
+        },
+        {
+          "date": "Tuesday, December 22, 2026",
+          "awayTeam": "Arizona State",
+          "awayTeamAbbrev": "ASU",
+          "homeTeam": "Washington",
+          "homeTeamAbbrev": "WASH",
+          "awayTeamId": "arizona-state",
+          "homeTeamId": "washington",
+          "odds": {
+            "spread": {
+              "homeSpread": -4.5,
+              "awaySpread": 4.5
+            },
+            "moneyline": {
+              "home": -194,
+              "away": 162
+            },
+            "overUnder": 50.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Radiance Technologies Independence Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Independence Stadium"
+        },
+        {
+          "date": "Wednesday, December 23, 2026",
+          "awayTeam": "Louisiana",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Jacksonville State",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "AWM New Orleans Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Caesars Superdome"
+        },
+        {
+          "date": "Wednesday, December 23, 2026",
+          "awayTeam": "UTSA",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Air Force",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Lockheed Martin Armed Forces Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Amon G. Carter Stadium"
+        },
+        {
+          "date": "Wednesday, December 23, 2026",
+          "awayTeam": "Stanford",
+          "awayTeamAbbrev": "STAN",
+          "homeTeam": "Oregon State",
+          "homeTeamAbbrev": null,
+          "awayTeamId": "stanford",
+          "homeTeamId": null,
+          "odds": null,
+          "title": "San Diego County Credit Union Poinsettia Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Snapdragon Stadium"
+        },
+        {
+          "date": "Wednesday, December 23, 2026",
+          "awayTeam": "Liberty",
+          "awayTeamAbbrev": null,
+          "homeTeam": "New Mexico",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Frisco Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Ford Center At The Star"
+        }
+      ]
+    },
+    {
+      "week": 17,
+      "postseason": true,
+      "label": "CFP Quarterfinals & Bowls",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
+      "games": [
+        {
+          "date": "Thursday, December 24, 2026",
+          "awayTeam": "Wyoming",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Tulane",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Isleta New Mexico Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "University Stadium (NM)"
+        },
+        {
+          "date": "Thursday, December 24, 2026",
+          "awayTeam": "San Diego State",
+          "awayTeamAbbrev": null,
+          "homeTeam": "UNLV",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Sheraton Hawaiʻi Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Clarence T.C. Ching Athletics Complex"
+        },
+        {
+          "date": "Saturday, December 26, 2026",
+          "awayTeam": "Virginia",
+          "awayTeamAbbrev": "UVA",
+          "homeTeam": "Northwestern",
+          "homeTeamAbbrev": "NU",
+          "awayTeamId": "virginia",
+          "homeTeamId": "northwestern",
+          "odds": {
+            "spread": {
+              "homeSpread": -1.5,
+              "awaySpread": 1.5
+            },
+            "moneyline": {
+              "home": -113,
+              "away": -106
+            },
+            "overUnder": 42.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Bad Boy Mowers Pinstripe Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Yankee Stadium"
+        },
+        {
+          "date": "Saturday, December 26, 2026",
+          "awayTeam": "James Madison",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Pittsburgh",
+          "homeTeamAbbrev": "PITT",
+          "awayTeamId": null,
+          "homeTeamId": "pittsburgh",
+          "odds": null,
+          "title": "Wasabi Fenway Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Fenway Park"
+        },
+        {
+          "date": "Saturday, December 26, 2026",
+          "awayTeam": "Illinois",
+          "awayTeamAbbrev": "ILL",
+          "homeTeam": "North Carolina",
+          "homeTeamAbbrev": "UNC",
+          "awayTeamId": "illinois",
+          "homeTeamId": "north-carolina",
+          "odds": {
+            "spread": {
+              "homeSpread": -4.5,
+              "awaySpread": 4.5
+            },
+            "moneyline": {
+              "home": -182,
+              "away": 152
+            },
+            "overUnder": 48.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Duke's Mayo Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Bank of America Stadium"
+        },
+        {
+          "date": "Saturday, December 26, 2026",
+          "awayTeam": "Marshall",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Central Michigan",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "68 Ventures Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Hancock Whitney Stadium"
+        },
+        {
+          "date": "Saturday, December 26, 2026",
+          "awayTeam": "Minnesota",
+          "awayTeamAbbrev": "MINN",
+          "homeTeam": "UCF",
+          "homeTeamAbbrev": "UCF",
+          "awayTeamId": "minnesota",
+          "homeTeamId": "ucf",
+          "odds": {
+            "spread": {
+              "homeSpread": -3.5,
+              "awaySpread": 3.5
+            },
+            "moneyline": {
+              "home": -166,
+              "away": 138
+            },
+            "overUnder": 41.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Cactus Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Mountain America Stadium"
+        },
+        {
+          "date": "Monday, December 28, 2026",
+          "awayTeam": "Army",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Virginia Tech",
+          "homeTeamAbbrev": "VT",
+          "awayTeamId": null,
+          "homeTeamId": "virginia-tech",
+          "odds": null,
+          "title": "Freedom Mortgage Military Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Navy-Marine Corps Memorial Stadium"
+        },
+        {
+          "date": "Monday, December 28, 2026",
+          "awayTeam": "Duke",
+          "awayTeamAbbrev": "DUKE",
+          "homeTeam": "Arizona",
+          "homeTeamAbbrev": "ARIZ",
+          "awayTeamId": "duke",
+          "homeTeamId": "arizona",
+          "odds": {
+            "spread": {
+              "homeSpread": -4.5,
+              "awaySpread": 4.5
+            },
+            "moneyline": {
+              "home": -192,
+              "away": 160
+            },
+            "overUnder": 51.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "The Onion Holiday Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Snapdragon Stadium"
+        },
+        {
+          "date": "Tuesday, December 29, 2026",
+          "awayTeam": "East Carolina",
+          "awayTeamAbbrev": null,
+          "homeTeam": "South Carolina",
+          "homeTeamAbbrev": "SC",
+          "awayTeamId": null,
+          "homeTeamId": "south-carolina",
+          "odds": null,
+          "title": "JLab Birmingham Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Protective Stadium"
+        },
+        {
+          "date": "Tuesday, December 29, 2026",
+          "awayTeam": "Oklahoma State",
+          "awayTeamAbbrev": "OKST",
+          "homeTeam": "Clemson",
+          "homeTeamAbbrev": "CLEM",
+          "awayTeamId": "oklahoma-state",
+          "homeTeamId": "clemson",
+          "odds": {
+            "spread": {
+              "homeSpread": 2.5,
+              "awaySpread": -2.5
+            },
+            "moneyline": {
+              "home": 114,
+              "away": -137
+            },
+            "overUnder": 51.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Pop-Tarts Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Camping World Stadium"
+        },
+        {
+          "date": "Tuesday, December 29, 2026",
+          "awayTeam": "Houston",
+          "awayTeamAbbrev": "HOU",
+          "homeTeam": "Oregon",
+          "homeTeamAbbrev": "ORE",
+          "awayTeamId": "houston",
+          "homeTeamId": "oregon",
+          "odds": {
+            "spread": {
+              "homeSpread": -3.5,
+              "awaySpread": 3.5
+            },
+            "moneyline": {
+              "home": -188,
+              "away": 158
+            },
+            "overUnder": 56.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Valero Alamo Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Alamodome"
+        },
+        {
+          "date": "Wednesday, December 30, 2026",
+          "awayTeam": "Louisville",
+          "awayTeamAbbrev": "LOU",
+          "homeTeam": "Auburn",
+          "homeTeamAbbrev": "AUB",
+          "awayTeamId": "louisville",
+          "homeTeamId": "auburn",
+          "odds": {
+            "spread": {
+              "homeSpread": -7.5,
+              "awaySpread": 7.5
+            },
+            "moneyline": {
+              "home": -295,
+              "away": 240
+            },
+            "overUnder": 48.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "TaxSlayer Gator Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "EverBank Stadium"
+        },
+        {
+          "date": "Wednesday, December 30, 2026",
+          "awayTeam": "Penn State",
+          "awayTeamAbbrev": "PSU",
+          "homeTeam": "Kentucky",
+          "homeTeamAbbrev": "UK",
+          "awayTeamId": "penn-state",
+          "homeTeamId": "kentucky",
+          "odds": {
+            "spread": {
+              "homeSpread": -2.5,
+              "awaySpread": 2.5
+            },
+            "moneyline": {
+              "home": -150,
+              "away": 126
+            },
+            "overUnder": 46.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Liberty Mutual Music City Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Nissan Stadium"
+        },
+        {
+          "date": "Wednesday, December 30, 2026",
+          "awayTeam": "TBD",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Utah",
+          "homeTeamAbbrev": "UTAH",
+          "awayTeamId": null,
+          "homeTeamId": "utah",
+          "odds": null,
+          "title": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+          "playoffRound": "Quarterfinal",
+          "neutralSite": true,
+          "venue": "State Farm Stadium"
+        }
+      ]
+    },
+    {
+      "week": 18,
+      "postseason": true,
+      "label": "CFP Quarterfinals & Bowls",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-06",
+      "games": [
+        {
+          "date": "Thursday, December 31, 2026",
+          "awayTeam": "Florida",
+          "awayTeamAbbrev": "FLA",
+          "homeTeam": "Nebraska",
+          "homeTeamAbbrev": "NEB",
+          "awayTeamId": "florida",
+          "homeTeamId": "nebraska",
+          "odds": {
+            "spread": {
+              "homeSpread": 3.5,
+              "awaySpread": -3.5
+            },
+            "moneyline": {
+              "home": 120,
+              "away": -142
+            },
+            "overUnder": 47.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "ReliaQuest Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Raymond James Stadium"
+        },
+        {
+          "date": "Thursday, December 31, 2026",
+          "awayTeam": "SMU",
+          "awayTeamAbbrev": "SMU",
+          "homeTeam": "UCLA",
+          "homeTeamAbbrev": "UCLA",
+          "awayTeamId": "smu",
+          "homeTeamId": "ucla",
+          "odds": {
+            "spread": {
+              "homeSpread": -4.5,
+              "awaySpread": 4.5
+            },
+            "moneyline": {
+              "home": -200,
+              "away": 164
+            },
+            "overUnder": 48.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Old El Paso Sun Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Sun Bowl"
+        },
+        {
+          "date": "Thursday, December 31, 2026",
+          "awayTeam": "USC",
+          "awayTeamAbbrev": "USC",
+          "homeTeam": "Ole Miss",
+          "homeTeamAbbrev": "MISS",
+          "awayTeamId": "usc",
+          "homeTeamId": "ole-miss",
+          "odds": {
+            "spread": {
+              "homeSpread": 1.5,
+              "awaySpread": -1.5
+            },
+            "moneyline": {
+              "home": -110,
+              "away": -110
+            },
+            "overUnder": 58.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Las Vegas Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Allegiant Stadium"
+        },
+        {
+          "date": "Thursday, December 31, 2026",
+          "awayTeam": "Baylor",
+          "awayTeamAbbrev": "BAY",
+          "homeTeam": "Missouri",
+          "homeTeamAbbrev": "MIZ",
+          "awayTeamId": "baylor",
+          "homeTeamId": "missouri",
+          "odds": {
+            "spread": {
+              "homeSpread": -2.5,
+              "awaySpread": 2.5
+            },
+            "moneyline": {
+              "home": -126,
+              "away": 104
+            },
+            "overUnder": 44.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Kinder's Texas Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Reliant Stadium"
+        },
+        {
+          "date": "Friday, January 1, 2027",
+          "awayTeam": "TBD",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Notre Dame",
+          "homeTeamAbbrev": "ND",
+          "awayTeamId": null,
+          "homeTeamId": "notre-dame",
+          "odds": null,
+          "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+          "playoffRound": "Quarterfinal",
+          "neutralSite": true,
+          "venue": "AT&T Stadium"
+        },
+        {
+          "date": "Friday, January 1, 2027",
+          "awayTeam": "TBD",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Georgia",
+          "homeTeamAbbrev": "UGA",
+          "awayTeamId": null,
+          "homeTeamId": "georgia",
+          "odds": null,
+          "title": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+          "playoffRound": "Quarterfinal",
+          "neutralSite": true,
+          "venue": "Mercedes-Benz Stadium"
+        },
+        {
+          "date": "Friday, January 1, 2027",
+          "awayTeam": "TBD",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Wake Forest",
+          "homeTeamAbbrev": "WAKE",
+          "awayTeamId": null,
+          "homeTeamId": "wake-forest",
+          "odds": null,
+          "title": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+          "playoffRound": "Quarterfinal",
+          "neutralSite": true,
+          "venue": "Rose Bowl"
+        },
+        {
+          "date": "Saturday, January 2, 2027",
+          "awayTeam": "Oklahoma",
+          "awayTeamAbbrev": "OU",
+          "homeTeam": "Wisconsin",
+          "homeTeamAbbrev": "WIS",
+          "awayTeamId": "oklahoma",
+          "homeTeamId": "wisconsin",
+          "odds": {
+            "spread": {
+              "homeSpread": 4.5,
+              "awaySpread": -4.5
+            },
+            "moneyline": {
+              "home": 164,
+              "away": -200
+            },
+            "overUnder": 37.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "Ethos Citrus Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Camping World Stadium"
+        },
+        {
+          "date": "Saturday, January 2, 2027",
+          "awayTeam": "Memphis",
+          "awayTeamAbbrev": null,
+          "homeTeam": "Louisiana Tech",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "SERVPRO First Responder Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Gerald J. Ford Stadium"
+        },
+        {
+          "date": "Saturday, January 2, 2027",
+          "awayTeam": "Ohio",
+          "awayTeamAbbrev": null,
+          "homeTeam": "North Dakota State",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "Snoop Dogg Arizona Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Casino Del Sol Stadium"
+        },
+        {
+          "date": "Saturday, January 2, 2027",
+          "awayTeam": "Iowa State",
+          "awayTeamAbbrev": "ISU",
+          "homeTeam": "LSU",
+          "homeTeamAbbrev": "LSU",
+          "awayTeamId": "iowa-state",
+          "homeTeamId": "lsu",
+          "odds": {
+            "spread": {
+              "homeSpread": -6.5,
+              "awaySpread": 6.5
+            },
+            "moneyline": {
+              "home": -235,
+              "away": 190
+            },
+            "overUnder": 52.5,
+            "source": "FanDuel",
+            "fetchedAt": "2026-12-09T02:45:45.936Z"
+          },
+          "title": "AutoZone Liberty Bowl",
+          "playoffRound": null,
+          "neutralSite": true,
+          "venue": "Simmons Bank Liberty Stadium"
+        }
+      ]
+    },
+    {
+      "week": 20,
+      "postseason": true,
+      "label": "CFP Semifinals",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-20",
+      "games": [
+        {
+          "date": "Thursday, January 14, 2027",
+          "awayTeam": "TBD",
+          "awayTeamAbbrev": null,
+          "homeTeam": "TBD",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "College Football Playoff Semifinal at the Capital One Orange Bowl",
+          "playoffRound": "Semifinal",
+          "neutralSite": true,
+          "venue": "Hard Rock Stadium"
+        },
+        {
+          "date": "Friday, January 15, 2027",
+          "awayTeam": "TBD",
+          "awayTeamAbbrev": null,
+          "homeTeam": "TBD",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+          "playoffRound": "Semifinal",
+          "neutralSite": true,
+          "venue": "Caesars Superdome"
+        }
+      ]
+    },
+    {
+      "week": 21,
+      "postseason": true,
+      "label": "CFP National Championship",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-27",
+      "games": [
+        {
+          "date": "Monday, January 25, 2027",
+          "awayTeam": "TBD",
+          "awayTeamAbbrev": null,
+          "homeTeam": "TBD",
+          "homeTeamAbbrev": null,
+          "awayTeamId": null,
+          "homeTeamId": null,
+          "odds": null,
+          "title": "College Football Playoff National Championship Presented by AT&T",
+          "playoffRound": "National Championship",
+          "neutralSite": true,
+          "venue": "Allegiant Stadium"
         }
       ]
     }
@@ -15150,6 +16095,29 @@
           "awayScore": 45,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Thursday, December 31, 2026",
+        "opponent": "Ole Miss",
+        "opponentAbbrev": "MISS",
+        "opponentId": "ole-miss",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": 1.5,
+            "awaySpread": -1.5
+          },
+          "moneyline": {
+            "home": -110,
+            "away": -110
+          },
+          "overUnder": 58.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Las Vegas Bowl",
+        "playoffRound": null
       }
     ],
     "north-carolina": [
@@ -15429,6 +16397,29 @@
           "awayScore": 6,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Saturday, December 26, 2026",
+        "opponent": "Illinois",
+        "opponentAbbrev": "ILL",
+        "opponentId": "illinois",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -182,
+            "away": 152
+          },
+          "overUnder": 48.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Duke's Mayo Bowl",
+        "playoffRound": null
       }
     ],
     "tcu": [
@@ -16266,6 +17257,29 @@
           "awayScore": 37,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Saturday, December 26, 2026",
+        "opponent": "Northwestern",
+        "opponentAbbrev": "NU",
+        "opponentId": "northwestern",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -1.5,
+            "awaySpread": 1.5
+          },
+          "moneyline": {
+            "home": -113,
+            "away": -106
+          },
+          "overUnder": 42.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Bad Boy Mowers Pinstripe Bowl",
+        "playoffRound": null
       }
     ],
     "stanford": [
@@ -16542,6 +17556,17 @@
           "awayScore": 34,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Wednesday, December 23, 2026",
+        "opponent": "Oregon State",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "away",
+        "odds": null,
+        "title": "San Diego County Credit Union Poinsettia Bowl",
+        "playoffRound": null
       }
     ],
     "florida-state": [
@@ -17112,22 +18137,33 @@
         "homeAway": "home",
         "odds": {
           "spread": {
-            "homeSpread": -2.5,
-            "awaySpread": 2.5
+            "homeSpread": -1.5,
+            "awaySpread": 1.5
           },
           "moneyline": {
-            "home": -135,
-            "away": 114
+            "home": -125,
+            "away": 105
           },
           "overUnder": 61.5,
           "source": "DraftKings",
-          "fetchedAt": "2026-12-03T11:16:45.602Z"
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
         },
         "score": {
           "homeScore": 34,
           "awayScore": 33,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Wednesday, December 30, 2026",
+        "opponent": "TBD",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "home",
+        "odds": null,
+        "title": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+        "playoffRound": "Quarterfinal"
       }
     ],
     "missouri": [
@@ -17408,6 +18444,29 @@
           "awayScore": 34,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Thursday, December 31, 2026",
+        "opponent": "Baylor",
+        "opponentAbbrev": "BAY",
+        "opponentId": "baylor",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -2.5,
+            "awaySpread": 2.5
+          },
+          "moneyline": {
+            "home": -126,
+            "away": 104
+          },
+          "overUnder": 44.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Kinder's Texas Bowl",
+        "playoffRound": null
       }
     ],
     "rutgers": [
@@ -17965,6 +19024,29 @@
           "awayScore": 28,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Saturday, December 26, 2026",
+        "opponent": "Minnesota",
+        "opponentAbbrev": "MINN",
+        "opponentId": "minnesota",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -3.5,
+            "awaySpread": 3.5
+          },
+          "moneyline": {
+            "home": -166,
+            "away": 138
+          },
+          "overUnder": 41.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Cactus Bowl",
+        "playoffRound": null
       }
     ],
     "wake-forest": [
@@ -18271,6 +19353,17 @@
           "awayScore": 34,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Friday, January 1, 2027",
+        "opponent": "TBD",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "home",
+        "odds": null,
+        "title": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential",
+        "playoffRound": "Quarterfinal"
       }
     ],
     "colorado": [
@@ -19140,6 +20233,29 @@
           "awayScore": 5,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Saturday, December 26, 2026",
+        "opponent": "UCF",
+        "opponentAbbrev": "UCF",
+        "opponentId": "ucf",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -3.5,
+            "awaySpread": 3.5
+          },
+          "moneyline": {
+            "home": -166,
+            "away": 138
+          },
+          "overUnder": 41.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Cactus Bowl",
+        "playoffRound": null
       }
     ],
     "illinois": [
@@ -19420,6 +20536,29 @@
           "awayScore": 17,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Saturday, December 26, 2026",
+        "opponent": "North Carolina",
+        "opponentAbbrev": "UNC",
+        "opponentId": "north-carolina",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -182,
+            "away": 152
+          },
+          "overUnder": 48.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Duke's Mayo Bowl",
+        "playoffRound": null
       }
     ],
     "miami-fl": [
@@ -19725,6 +20864,29 @@
           "awayScore": 34,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Saturday, December 19, 2026",
+        "opponent": "Texas Tech",
+        "opponentAbbrev": "TTU",
+        "opponentId": "texas-tech",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -7,
+            "awaySpread": 7
+          },
+          "moneyline": {
+            "home": -265,
+            "away": 215
+          },
+          "overUnder": 64.5,
+          "source": "DraftKings",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "College Football Playoff First Round Game",
+        "playoffRound": "First Round"
       }
     ],
     "oklahoma": [
@@ -20005,6 +21167,29 @@
           "awayScore": 34,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Saturday, January 2, 2027",
+        "opponent": "Wisconsin",
+        "opponentAbbrev": "WIS",
+        "opponentId": "wisconsin",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": 4.5,
+            "awaySpread": -4.5
+          },
+          "moneyline": {
+            "home": 164,
+            "away": -200
+          },
+          "overUnder": 37.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Ethos Citrus Bowl",
+        "playoffRound": null
       }
     ],
     "purdue": [
@@ -21419,6 +22604,29 @@
           "awayScore": 33,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Tuesday, December 29, 2026",
+        "opponent": "Houston",
+        "opponentAbbrev": "HOU",
+        "opponentId": "houston",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -3.5,
+            "awaySpread": 3.5
+          },
+          "moneyline": {
+            "home": -188,
+            "away": 158
+          },
+          "overUnder": 56.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Valero Alamo Bowl",
+        "playoffRound": null
       }
     ],
     "georgia": [
@@ -21722,6 +22930,17 @@
           "awayScore": 17,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Friday, January 1, 2027",
+        "opponent": "TBD",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "home",
+        "odds": null,
+        "title": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+        "playoffRound": "Quarterfinal"
       }
     ],
     "texas": [
@@ -22028,6 +23247,17 @@
           "awayScore": 17,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Saturday, December 19, 2026",
+        "opponent": "Boise State",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "home",
+        "odds": null,
+        "title": "College Football Playoff First Round Game",
+        "playoffRound": "First Round"
       }
     ],
     "indiana": [
@@ -22317,6 +23547,29 @@
           "awayScore": 21,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Friday, December 18, 2026",
+        "opponent": "BYU",
+        "opponentAbbrev": "BYU",
+        "opponentId": "byu",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -1.5,
+            "awaySpread": 1.5
+          },
+          "moneyline": {
+            "home": -126,
+            "away": 106
+          },
+          "overUnder": 43.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "College Football Playoff First Round Game",
+        "playoffRound": "First Round"
       }
     ],
     "texas-am": [
@@ -22876,6 +24129,29 @@
           "awayScore": 17,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Tuesday, December 29, 2026",
+        "opponent": "Oklahoma State",
+        "opponentAbbrev": "OKST",
+        "opponentId": "oklahoma-state",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": 2.5,
+            "awaySpread": -2.5
+          },
+          "moneyline": {
+            "home": 114,
+            "away": -137
+          },
+          "overUnder": 51.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Pop-Tarts Bowl",
+        "playoffRound": null
       }
     ],
     "lsu": [
@@ -23155,6 +24431,29 @@
           "awayScore": 25,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Saturday, January 2, 2027",
+        "opponent": "Iowa State",
+        "opponentAbbrev": "ISU",
+        "opponentId": "iowa-state",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -6.5,
+            "awaySpread": 6.5
+          },
+          "moneyline": {
+            "home": -235,
+            "away": 190
+          },
+          "overUnder": 52.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "AutoZone Liberty Bowl",
+        "playoffRound": null
       }
     ],
     "texas-tech": [
@@ -23428,22 +24727,45 @@
         "homeAway": "away",
         "odds": {
           "spread": {
-            "homeSpread": -2.5,
-            "awaySpread": 2.5
+            "homeSpread": -1.5,
+            "awaySpread": 1.5
           },
           "moneyline": {
-            "home": -135,
-            "away": 114
+            "home": -125,
+            "away": 105
           },
           "overUnder": 61.5,
           "source": "DraftKings",
-          "fetchedAt": "2026-12-03T11:16:45.602Z"
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
         },
         "score": {
           "homeScore": 34,
           "awayScore": 33,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Saturday, December 19, 2026",
+        "opponent": "Miami (FL)",
+        "opponentAbbrev": "MIA",
+        "opponentId": "miami-fl",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -7,
+            "awaySpread": 7
+          },
+          "moneyline": {
+            "home": -265,
+            "away": 215
+          },
+          "overUnder": 64.5,
+          "source": "DraftKings",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "College Football Playoff First Round Game",
+        "playoffRound": "First Round"
       }
     ],
     "alabama": [
@@ -23724,6 +25046,29 @@
           "awayScore": 30,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Friday, December 18, 2026",
+        "opponent": "Cincinnati",
+        "opponentAbbrev": "CIN",
+        "opponentId": "cincinnati",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -13.5,
+            "awaySpread": 13.5
+          },
+          "moneyline": {
+            "home": -550,
+            "away": 420
+          },
+          "overUnder": 54.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Union Home Mortgage Gasparilla Bowl",
+        "playoffRound": null
       }
     ],
     "byu": [
@@ -24004,6 +25349,29 @@
           "awayScore": 10,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Friday, December 18, 2026",
+        "opponent": "Indiana",
+        "opponentAbbrev": "IU",
+        "opponentId": "indiana",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -1.5,
+            "awaySpread": 1.5
+          },
+          "moneyline": {
+            "home": -126,
+            "away": 106
+          },
+          "overUnder": 43.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "College Football Playoff First Round Game",
+        "playoffRound": "First Round"
       }
     ],
     "michigan": [
@@ -24547,6 +25915,29 @@
           "awayScore": 27,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Wednesday, December 30, 2026",
+        "opponent": "Kentucky",
+        "opponentAbbrev": "UK",
+        "opponentId": "kentucky",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -2.5,
+            "awaySpread": 2.5
+          },
+          "moneyline": {
+            "home": -150,
+            "away": 126
+          },
+          "overUnder": 46.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Liberty Mutual Music City Bowl",
+        "playoffRound": null
       }
     ],
     "tennessee": [
@@ -24827,6 +26218,29 @@
           "awayScore": 26,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Saturday, December 19, 2026",
+        "opponent": "Iowa",
+        "opponentAbbrev": "IOWA",
+        "opponentId": "iowa",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -194,
+            "away": 162
+          },
+          "overUnder": 37.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "College Football Playoff First Round Game",
+        "playoffRound": "First Round"
       }
     ],
     "iowa": [
@@ -25107,6 +26521,29 @@
           "awayScore": 7,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Saturday, December 19, 2026",
+        "opponent": "Tennessee",
+        "opponentAbbrev": "TENN",
+        "opponentId": "tennessee",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -194,
+            "away": 162
+          },
+          "overUnder": 37.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "College Football Playoff First Round Game",
+        "playoffRound": "First Round"
       }
     ],
     "houston": [
@@ -25370,6 +26807,29 @@
           "awayScore": 27,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Tuesday, December 29, 2026",
+        "opponent": "Oregon",
+        "opponentAbbrev": "ORE",
+        "opponentId": "oregon",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -3.5,
+            "awaySpread": 3.5
+          },
+          "moneyline": {
+            "home": -188,
+            "away": 158
+          },
+          "overUnder": 56.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Valero Alamo Bowl",
+        "playoffRound": null
       }
     ],
     "west-virginia": [
@@ -26190,6 +27650,29 @@
           "awayScore": 7,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Thursday, December 31, 2026",
+        "opponent": "Florida",
+        "opponentAbbrev": "FLA",
+        "opponentId": "florida",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": 3.5,
+            "awaySpread": -3.5
+          },
+          "moneyline": {
+            "home": 120,
+            "away": -142
+          },
+          "overUnder": 47.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "ReliaQuest Bowl",
+        "playoffRound": null
       }
     ],
     "pittsburgh": [
@@ -26467,6 +27950,17 @@
           "awayScore": 17,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Saturday, December 26, 2026",
+        "opponent": "James Madison",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "home",
+        "odds": null,
+        "title": "Wasabi Fenway Bowl",
+        "playoffRound": null
       }
     ],
     "south-carolina": [
@@ -26747,6 +28241,17 @@
           "awayScore": 17,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Tuesday, December 29, 2026",
+        "opponent": "East Carolina",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "home",
+        "odds": null,
+        "title": "JLab Birmingham Bowl",
+        "playoffRound": null
       }
     ],
     "kentucky": [
@@ -27027,6 +28532,29 @@
           "awayScore": 21,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Wednesday, December 30, 2026",
+        "opponent": "Penn State",
+        "opponentAbbrev": "PSU",
+        "opponentId": "penn-state",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -2.5,
+            "awaySpread": 2.5
+          },
+          "moneyline": {
+            "home": -150,
+            "away": 126
+          },
+          "overUnder": 46.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Liberty Mutual Music City Bowl",
+        "playoffRound": null
       }
     ],
     "iowa-state": [
@@ -27304,6 +28832,29 @@
           "awayScore": 20,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Saturday, January 2, 2027",
+        "opponent": "LSU",
+        "opponentAbbrev": "LSU",
+        "opponentId": "lsu",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -6.5,
+            "awaySpread": 6.5
+          },
+          "moneyline": {
+            "home": -235,
+            "away": 190
+          },
+          "overUnder": 52.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "AutoZone Liberty Bowl",
+        "playoffRound": null
       }
     ],
     "baylor": [
@@ -27583,6 +29134,29 @@
           "awayScore": 27,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Thursday, December 31, 2026",
+        "opponent": "Missouri",
+        "opponentAbbrev": "MIZ",
+        "opponentId": "missouri",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -2.5,
+            "awaySpread": 2.5
+          },
+          "moneyline": {
+            "home": -126,
+            "away": 104
+          },
+          "overUnder": 44.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Kinder's Texas Bowl",
+        "playoffRound": null
       }
     ],
     "auburn": [
@@ -27862,6 +29436,29 @@
           "awayScore": 30,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Wednesday, December 30, 2026",
+        "opponent": "Louisville",
+        "opponentAbbrev": "LOU",
+        "opponentId": "louisville",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -7.5,
+            "awaySpread": 7.5
+          },
+          "moneyline": {
+            "home": -295,
+            "away": 240
+          },
+          "overUnder": 48.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "TaxSlayer Gator Bowl",
+        "playoffRound": null
       }
     ],
     "boston-college": [
@@ -28437,6 +30034,29 @@
           "awayScore": 10,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Friday, December 18, 2026",
+        "opponent": "Alabama",
+        "opponentAbbrev": "ALA",
+        "opponentId": "alabama",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -13.5,
+            "awaySpread": 13.5
+          },
+          "moneyline": {
+            "home": -550,
+            "away": 420
+          },
+          "overUnder": 54.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Union Home Mortgage Gasparilla Bowl",
+        "playoffRound": null
       }
     ],
     "duke": [
@@ -28717,6 +30337,29 @@
           "awayScore": 7,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Monday, December 28, 2026",
+        "opponent": "Arizona",
+        "opponentAbbrev": "ARIZ",
+        "opponentId": "arizona",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -192,
+            "away": 160
+          },
+          "overUnder": 51.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "The Onion Holiday Bowl",
+        "playoffRound": null
       }
     ],
     "oklahoma-state": [
@@ -28997,6 +30640,29 @@
           "awayScore": 47,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Tuesday, December 29, 2026",
+        "opponent": "Clemson",
+        "opponentAbbrev": "CLEM",
+        "opponentId": "clemson",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": 2.5,
+            "awaySpread": -2.5
+          },
+          "moneyline": {
+            "home": 114,
+            "away": -137
+          },
+          "overUnder": 51.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Pop-Tarts Bowl",
+        "playoffRound": null
       }
     ],
     "arkansas": [
@@ -30380,6 +32046,17 @@
           "awayScore": 37,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Monday, December 28, 2026",
+        "opponent": "Army",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "home",
+        "odds": null,
+        "title": "Freedom Mortgage Military Bowl",
+        "playoffRound": null
       }
     ],
     "florida": [
@@ -30660,6 +32337,29 @@
           "awayScore": 26,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Thursday, December 31, 2026",
+        "opponent": "Nebraska",
+        "opponentAbbrev": "NEB",
+        "opponentId": "nebraska",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": 3.5,
+            "awaySpread": -3.5
+          },
+          "moneyline": {
+            "home": 120,
+            "away": -142
+          },
+          "overUnder": 47.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "ReliaQuest Bowl",
+        "playoffRound": null
       }
     ],
     "maryland": [
@@ -31217,6 +32917,29 @@
           "awayScore": 17,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Saturday, December 26, 2026",
+        "opponent": "Virginia",
+        "opponentAbbrev": "UVA",
+        "opponentId": "virginia",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -1.5,
+            "awaySpread": 1.5
+          },
+          "moneyline": {
+            "home": -113,
+            "away": -106
+          },
+          "overUnder": 42.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Bad Boy Mowers Pinstripe Bowl",
+        "playoffRound": null
       }
     ],
     "arizona": [
@@ -31480,6 +33203,29 @@
           "awayScore": 21,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Monday, December 28, 2026",
+        "opponent": "Duke",
+        "opponentAbbrev": "DUKE",
+        "opponentId": "duke",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -192,
+            "away": 160
+          },
+          "overUnder": 51.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "The Onion Holiday Bowl",
+        "playoffRound": null
       }
     ],
     "arizona-state": [
@@ -31760,6 +33506,29 @@
           "awayScore": 21,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Tuesday, December 22, 2026",
+        "opponent": "Washington",
+        "opponentAbbrev": "WASH",
+        "opponentId": "washington",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -194,
+            "away": 162
+          },
+          "overUnder": 50.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Radiance Technologies Independence Bowl",
+        "playoffRound": null
       }
     ],
     "ucla": [
@@ -32065,6 +33834,29 @@
           "awayScore": 21,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Thursday, December 31, 2026",
+        "opponent": "SMU",
+        "opponentAbbrev": "SMU",
+        "opponentId": "smu",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -200,
+            "away": 164
+          },
+          "overUnder": 48.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Old El Paso Sun Bowl",
+        "playoffRound": null
       }
     ],
     "california": [
@@ -32623,6 +34415,29 @@
           "awayScore": 5,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Saturday, January 2, 2027",
+        "opponent": "Oklahoma",
+        "opponentAbbrev": "OU",
+        "opponentId": "oklahoma",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": 4.5,
+            "awaySpread": -4.5
+          },
+          "moneyline": {
+            "home": 164,
+            "away": -200
+          },
+          "overUnder": 37.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Ethos Citrus Bowl",
+        "playoffRound": null
       }
     ],
     "notre-dame": [
@@ -32899,6 +34714,17 @@
           "awayScore": 52,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Friday, January 1, 2027",
+        "opponent": "TBD",
+        "opponentAbbrev": null,
+        "opponentId": null,
+        "homeAway": "home",
+        "odds": null,
+        "title": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+        "playoffRound": "Quarterfinal"
       }
     ],
     "louisville": [
@@ -33195,6 +35021,29 @@
           "awayScore": 21,
           "status": "final"
         }
+      },
+      {
+        "week": 17,
+        "date": "Wednesday, December 30, 2026",
+        "opponent": "Auburn",
+        "opponentAbbrev": "AUB",
+        "opponentId": "auburn",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -7.5,
+            "awaySpread": 7.5
+          },
+          "moneyline": {
+            "home": -295,
+            "away": 240
+          },
+          "overUnder": 48.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "TaxSlayer Gator Bowl",
+        "playoffRound": null
       }
     ],
     "ole-miss": [
@@ -33474,6 +35323,29 @@
           "awayScore": 17,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Thursday, December 31, 2026",
+        "opponent": "USC",
+        "opponentAbbrev": "USC",
+        "opponentId": "usc",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": 1.5,
+            "awaySpread": -1.5
+          },
+          "moneyline": {
+            "home": -110,
+            "away": -110
+          },
+          "overUnder": 58.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Las Vegas Bowl",
+        "playoffRound": null
       }
     ],
     "washington": [
@@ -33737,6 +35609,29 @@
           "awayScore": 33,
           "status": "final"
         }
+      },
+      {
+        "week": 16,
+        "date": "Tuesday, December 22, 2026",
+        "opponent": "Arizona State",
+        "opponentAbbrev": "ASU",
+        "opponentId": "arizona-state",
+        "homeAway": "home",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -194,
+            "away": 162
+          },
+          "overUnder": 50.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Radiance Technologies Independence Bowl",
+        "playoffRound": null
       }
     ],
     "smu": [
@@ -34017,8 +35912,30 @@
           "awayScore": 34,
           "status": "final"
         }
+      },
+      {
+        "week": 18,
+        "date": "Thursday, December 31, 2026",
+        "opponent": "UCLA",
+        "opponentAbbrev": "UCLA",
+        "opponentId": "ucla",
+        "homeAway": "away",
+        "odds": {
+          "spread": {
+            "homeSpread": -4.5,
+            "awaySpread": 4.5
+          },
+          "moneyline": {
+            "home": -200,
+            "away": 164
+          },
+          "overUnder": 48.5,
+          "source": "FanDuel",
+          "fetchedAt": "2026-12-09T02:45:45.936Z"
+        },
+        "title": "Old El Paso Sun Bowl",
+        "playoffRound": null
       }
     ]
-  },
-  "scoresUpdatedAt": "2026-12-06T15:06:35.762Z"
+  }
 }

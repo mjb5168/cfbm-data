@@ -1,6 +1,6 @@
 {
   "model": "v1-70/30",
-  "updatedAt": "2026-12-06T15:06:38.299Z",
+  "updatedAt": "2026-12-09T02:45:50.494Z",
   "gradedGames": 337,
   "straightUp": {
     "wins": 201,
@@ -5536,5 +5536,6 @@
       "pickAts": "cover"
     }
   ],
-  "pendingFlags": []
+  "pendingFlags": [],
+  "postseason": null
 }
