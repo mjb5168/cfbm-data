@@ -3,7 +3,7 @@
     "teamId": "alabama",
     "displayName": "Alabama",
     "abbreviation": "ALA",
-    "scrapedAt": "2026-12-03T11:16:27.472Z",
+    "scrapedAt": "2026-12-10T11:14:47.250Z",
     "quarterback": {
       "yearsWithProgram": 1,
       "experience": 1,
@@ -460,7 +460,7 @@
     "teamId": "arizona",
     "displayName": "Arizona",
     "abbreviation": "ARIZ",
-    "scrapedAt": "2026-12-03T11:16:12.846Z",
+    "scrapedAt": "2026-12-10T11:14:34.342Z",
     "quarterback": {
       "yearsWithProgram": 4,
       "experience": 4,
@@ -917,7 +917,7 @@
     "teamId": "arizona-state",
     "displayName": "Arizona State",
     "abbreviation": "ASU",
-    "scrapedAt": "2026-12-03T11:16:13.838Z",
+    "scrapedAt": "2026-12-10T11:14:35.112Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 0,
@@ -1374,7 +1374,7 @@
     "teamId": "arkansas",
     "displayName": "Arkansas",
     "abbreviation": "ARK",
-    "scrapedAt": "2026-12-03T11:16:28.368Z",
+    "scrapedAt": "2026-12-10T11:14:48.046Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 2,
@@ -1831,7 +1831,7 @@
     "teamId": "auburn",
     "displayName": "Auburn",
     "abbreviation": "AUB",
-    "scrapedAt": "2026-12-03T11:16:29.325Z",
+    "scrapedAt": "2026-12-10T11:14:48.866Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -2288,7 +2288,7 @@
     "teamId": "baylor",
     "displayName": "Baylor",
     "abbreviation": "BAY",
-    "scrapedAt": "2026-12-03T11:16:14.824Z",
+    "scrapedAt": "2026-12-10T11:14:35.920Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 2,
@@ -2745,7 +2745,7 @@
     "teamId": "boston-college",
     "displayName": "Boston College",
     "abbreviation": "BC",
-    "scrapedAt": "2026-12-03T11:15:41.126Z",
+    "scrapedAt": "2026-12-10T11:14:05.702Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -3202,7 +3202,7 @@
     "teamId": "byu",
     "displayName": "BYU",
     "abbreviation": "BYU",
-    "scrapedAt": "2026-12-03T11:16:15.739Z",
+    "scrapedAt": "2026-12-10T11:14:36.727Z",
     "quarterback": {
       "yearsWithProgram": 1,
       "experience": 1,
@@ -3659,7 +3659,7 @@
     "teamId": "california",
     "displayName": "California",
     "abbreviation": "CAL",
-    "scrapedAt": "2026-12-03T11:15:42.120Z",
+    "scrapedAt": "2026-12-10T11:14:06.516Z",
     "quarterback": {
       "yearsWithProgram": 1,
       "experience": 1,
@@ -4116,7 +4116,7 @@
     "teamId": "cincinnati",
     "displayName": "Cincinnati",
     "abbreviation": "CIN",
-    "scrapedAt": "2026-12-03T11:16:16.598Z",
+    "scrapedAt": "2026-12-10T11:14:37.538Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -4573,7 +4573,7 @@
     "teamId": "clemson",
     "displayName": "Clemson",
     "abbreviation": "CLEM",
-    "scrapedAt": "2026-12-03T11:15:43.024Z",
+    "scrapedAt": "2026-12-10T11:14:07.405Z",
     "quarterback": {
       "yearsWithProgram": 4,
       "experience": 4,
@@ -5030,7 +5030,7 @@
     "teamId": "colorado",
     "displayName": "Colorado",
     "abbreviation": "COLO",
-    "scrapedAt": "2026-12-03T11:16:17.439Z",
+    "scrapedAt": "2026-12-10T11:14:38.357Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 2,
@@ -5487,7 +5487,7 @@
     "teamId": "duke",
     "displayName": "Duke",
     "abbreviation": "DUKE",
-    "scrapedAt": "2026-12-03T11:15:43.901Z",
+    "scrapedAt": "2026-12-10T11:14:08.225Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -5944,7 +5944,7 @@
     "teamId": "florida",
     "displayName": "Florida",
     "abbreviation": "FLA",
-    "scrapedAt": "2026-12-03T11:16:30.319Z",
+    "scrapedAt": "2026-12-10T11:14:49.655Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 2,
@@ -6401,7 +6401,7 @@
     "teamId": "florida-state",
     "displayName": "Florida State",
     "abbreviation": "FSU",
-    "scrapedAt": "2026-12-03T11:15:44.720Z",
+    "scrapedAt": "2026-12-10T11:14:09.103Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -6858,7 +6858,7 @@
     "teamId": "georgia",
     "displayName": "Georgia",
     "abbreviation": "UGA",
-    "scrapedAt": "2026-12-03T11:16:31.161Z",
+    "scrapedAt": "2026-12-10T11:14:50.446Z",
     "quarterback": {
       "yearsWithProgram": 4,
       "experience": 4,
@@ -6932,10 +6932,10 @@
       ]
     },
     "wideReceiver": {
-      "yearsWithProgram": 1.2,
-      "experience": 2.3,
-      "starRating": 3.3,
-      "starRatingHS": 2.7,
+      "yearsWithProgram": 0.3,
+      "experience": 1,
+      "starRating": 4,
+      "starRatingHS": 3.3,
       "playersUsed": [
         {
           "name": "ISIAH CANION",
@@ -6954,44 +6954,44 @@
           "jersey": 6
         },
         {
-          "name": "LONDON HUMPHREYS",
-          "yearsWithProgram": 1.5,
-          "experience": 3,
-          "classText": "SR/TR",
+          "name": "TALYN TAYLOR",
+          "yearsWithProgram": 1,
+          "experience": 1,
+          "classText": "RS FR",
           "currentYearTransfer": false,
-          "olderTransfer": true,
+          "olderTransfer": false,
           "position": "WR-Z",
-          "stars": 3,
+          "stars": 4,
           "transferStars": null,
-          "effectiveStars": 3,
+          "effectiveStars": 4,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5078453.png",
-          "jersey": 16
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5141671.png",
+          "jersey": 1
         },
         {
-          "name": "SACOVIE WHITE-HELTON",
-          "yearsWithProgram": 2,
-          "experience": 2,
-          "classText": "RS SO",
+          "name": "CRAIG DANDRIDGE",
+          "yearsWithProgram": 0,
+          "experience": 0,
+          "classText": "FR",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "WR-SL",
-          "stars": 3,
+          "stars": 4,
           "transferStars": null,
-          "effectiveStars": 3,
+          "effectiveStars": 4,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5105269.png",
-          "jersey": 0
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5263766.png",
+          "jersey": 81
         }
       ]
     },
     "offensiveLine": {
-      "yearsWithProgram": 1.4,
-      "experience": 1.4,
-      "starRating": 4,
-      "starRatingHS": 4,
+      "yearsWithProgram": 2,
+      "experience": 2,
+      "starRating": 3.8,
+      "starRatingHS": 3.8,
       "playersUsed": [
         {
           "name": "EARNEST GREENE III",
@@ -7026,20 +7026,20 @@
           "jersey": 63
         },
         {
-          "name": "CORTEZ SMITH",
-          "yearsWithProgram": 1,
-          "experience": 1,
-          "classText": "RS FR",
+          "name": "DREW BOBO",
+          "yearsWithProgram": 4,
+          "experience": 4,
+          "classText": "RS SR",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "C",
-          "stars": 4,
+          "stars": 3,
           "transferStars": null,
-          "effectiveStars": 4,
+          "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5141699.png",
-          "jersey": 50
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4896304.png",
+          "jersey": 74
         },
         {
           "name": "ZYKIE HELTON",
@@ -7293,13 +7293,13 @@
       }
     },
     "blueChip": {
-      "pct": 82,
-      "count": 18,
+      "pct": 86,
+      "count": 19,
       "starters": 22
     },
     "blueChipHS": {
-      "pct": 77,
-      "count": 17,
+      "pct": 82,
+      "count": 18,
       "starters": 22
     },
     "_source": {
@@ -7315,7 +7315,7 @@
     "teamId": "georgia-tech",
     "displayName": "Georgia Tech",
     "abbreviation": "GT",
-    "scrapedAt": "2026-12-03T11:15:45.620Z",
+    "scrapedAt": "2026-12-10T11:14:09.879Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 2,
@@ -7772,7 +7772,7 @@
     "teamId": "houston",
     "displayName": "Houston",
     "abbreviation": "HOU",
-    "scrapedAt": "2026-12-03T11:16:18.309Z",
+    "scrapedAt": "2026-12-10T11:14:39.162Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 0,
@@ -8229,7 +8229,7 @@
     "teamId": "illinois",
     "displayName": "Illinois",
     "abbreviation": "ILL",
-    "scrapedAt": "2026-12-03T11:16:01.307Z",
+    "scrapedAt": "2026-12-10T11:14:24.011Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -8686,7 +8686,7 @@
     "teamId": "indiana",
     "displayName": "Indiana",
     "abbreviation": "IU",
-    "scrapedAt": "2026-12-03T11:16:02.199Z",
+    "scrapedAt": "2026-12-10T11:14:24.818Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -8816,8 +8816,8 @@
       ]
     },
     "offensiveLine": {
-      "yearsWithProgram": 2.8,
-      "experience": 3.2,
+      "yearsWithProgram": 2.2,
+      "experience": 2.6,
       "starRating": 3,
       "starRatingHS": 3,
       "playersUsed": [
@@ -8854,10 +8854,10 @@
           "jersey": 62
         },
         {
-          "name": "BRAY LYNCH",
-          "yearsWithProgram": 4,
-          "experience": 4,
-          "classText": "RS SR",
+          "name": "AUSTIN LEIBFRIED",
+          "yearsWithProgram": 2,
+          "experience": 2,
+          "classText": "RS SO",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "C",
@@ -8866,14 +8866,14 @@
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4833364.png",
-          "jersey": 74
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5151227.png",
+          "jersey": 70
         },
         {
-          "name": "AUSTIN LEIBFRIED",
-          "yearsWithProgram": 2,
-          "experience": 2,
-          "classText": "RS SO",
+          "name": "BAYLOR WILKIN",
+          "yearsWithProgram": 1,
+          "experience": 1,
+          "classText": "RS FR",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "RG",
@@ -8882,8 +8882,8 @@
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5151227.png",
-          "jersey": 70
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5222259.png",
+          "jersey": 61
         },
         {
           "name": "ADEDAMOLA AJANI",
@@ -8976,26 +8976,26 @@
       ]
     },
     "linebacker": {
-      "yearsWithProgram": 1.3,
-      "experience": 2.7,
-      "starRating": 3.3,
-      "starRatingHS": 3.3,
+      "yearsWithProgram": 2,
+      "experience": 3.3,
+      "starRating": 3,
+      "starRatingHS": 3,
       "playersUsed": [
         {
-          "name": "JACOB SAVAGE",
-          "yearsWithProgram": 0,
-          "experience": 0,
-          "classText": "FR",
+          "name": "ROLIJAH HARDY",
+          "yearsWithProgram": 2,
+          "experience": 2,
+          "classText": "JR",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "WLB",
-          "stars": 3,
+          "stars": 2,
           "transferStars": null,
-          "effectiveStars": 3,
-          "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": null,
-          "jersey": 21
+          "effectiveStars": 2,
+          "starsImputed": "unrated",
+          "starsImputedHS": "unrated",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5212941.png",
+          "jersey": 5
         },
         {
           "name": "ISAIAH JONES",
@@ -9143,7 +9143,7 @@
     "teamId": "iowa",
     "displayName": "Iowa",
     "abbreviation": "IOWA",
-    "scrapedAt": "2026-12-03T11:16:00.311Z",
+    "scrapedAt": "2026-12-10T11:14:23.209Z",
     "quarterback": {
       "yearsWithProgram": 1.5,
       "experience": 3,
@@ -9600,7 +9600,7 @@
     "teamId": "iowa-state",
     "displayName": "Iowa State",
     "abbreviation": "ISU",
-    "scrapedAt": "2026-12-03T11:16:19.195Z",
+    "scrapedAt": "2026-12-10T11:14:39.955Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -10057,7 +10057,7 @@
     "teamId": "kansas",
     "displayName": "Kansas",
     "abbreviation": "KU",
-    "scrapedAt": "2026-12-03T11:16:20.155Z",
+    "scrapedAt": "2026-12-10T11:14:40.742Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 2,
@@ -10514,7 +10514,7 @@
     "teamId": "kansas-state",
     "displayName": "Kansas State",
     "abbreviation": "KSU",
-    "scrapedAt": "2026-12-03T11:16:20.934Z",
+    "scrapedAt": "2026-12-10T11:14:41.573Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 2,
@@ -10971,7 +10971,7 @@
     "teamId": "kentucky",
     "displayName": "Kentucky",
     "abbreviation": "UK",
-    "scrapedAt": "2026-12-03T11:16:32.003Z",
+    "scrapedAt": "2026-12-10T11:14:51.261Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -11428,7 +11428,7 @@
     "teamId": "louisville",
     "displayName": "Louisville",
     "abbreviation": "LOU",
-    "scrapedAt": "2026-12-03T11:15:46.581Z",
+    "scrapedAt": "2026-12-10T11:14:10.941Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -11885,7 +11885,7 @@
     "teamId": "lsu",
     "displayName": "LSU",
     "abbreviation": "LSU",
-    "scrapedAt": "2026-12-03T11:16:32.920Z",
+    "scrapedAt": "2026-12-10T11:14:52.067Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -12342,28 +12342,28 @@
     "teamId": "maryland",
     "displayName": "Maryland",
     "abbreviation": "MD",
-    "scrapedAt": "2026-12-03T11:16:06.605Z",
+    "scrapedAt": "2026-12-10T11:14:28.759Z",
     "quarterback": {
-      "yearsWithProgram": 0,
-      "experience": 4,
-      "starRating": 3,
-      "starRatingHS": 2,
+      "yearsWithProgram": 1,
+      "experience": 1,
+      "starRating": 4,
+      "starRatingHS": 4,
       "playersUsed": [
         {
-          "name": "CARDELL WILLIAMS",
-          "yearsWithProgram": 0,
-          "experience": 4,
-          "classText": "RS SR/TR",
-          "currentYearTransfer": true,
+          "name": "MALIK WASHINGTON",
+          "yearsWithProgram": 1,
+          "experience": 1,
+          "classText": "SO",
+          "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "QB",
-          "stars": 2,
-          "transferStars": 3,
-          "effectiveStars": 3,
+          "stars": 4,
+          "transferStars": null,
+          "effectiveStars": 4,
           "starsImputed": null,
-          "starsImputedHS": "missing",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4872721.png",
-          "jersey": 6
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5141695.png",
+          "jersey": 7
         }
       ]
     },
@@ -12761,13 +12761,13 @@
     },
     "transferRate": {
       "overall": {
-        "pct": 32,
-        "count": 7,
+        "pct": 27,
+        "count": 6,
         "starters": 22
       },
       "offense": {
-        "pct": 36,
-        "count": 4,
+        "pct": 27,
+        "count": 3,
         "starters": 11
       },
       "defense": {
@@ -12777,13 +12777,13 @@
       }
     },
     "blueChip": {
-      "pct": 14,
-      "count": 3,
+      "pct": 18,
+      "count": 4,
       "starters": 22
     },
     "blueChipHS": {
-      "pct": 14,
-      "count": 3,
+      "pct": 18,
+      "count": 4,
       "starters": 22
     },
     "_source": {
@@ -12799,7 +12799,7 @@
     "teamId": "miami-fl",
     "displayName": "Miami (FL)",
     "abbreviation": "MIA",
-    "scrapedAt": "2026-12-03T11:15:47.539Z",
+    "scrapedAt": "2026-12-10T11:14:11.850Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -12873,26 +12873,26 @@
       ]
     },
     "wideReceiver": {
-      "yearsWithProgram": 0.3,
-      "experience": 2.3,
-      "starRating": 3.7,
-      "starRatingHS": 2.7,
+      "yearsWithProgram": 0.7,
+      "experience": 1.7,
+      "starRating": 3.3,
+      "starRatingHS": 3,
       "playersUsed": [
         {
-          "name": "VANDREVIUS JACOBS",
-          "yearsWithProgram": 0,
-          "experience": 3,
-          "classText": "RS JR/TR",
-          "currentYearTransfer": true,
+          "name": "DAYLYN UPSHAW",
+          "yearsWithProgram": 1,
+          "experience": 1,
+          "classText": "RS FR",
+          "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "WR-X",
-          "stars": 2,
-          "transferStars": 4,
-          "effectiveStars": 4,
+          "stars": 3,
+          "transferStars": null,
+          "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": "missing",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4870842.png",
-          "jersey": 8
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5164365.png",
+          "jersey": 7
         },
         {
           "name": "COOPER BARKATE",
@@ -12911,10 +12911,10 @@
           "jersey": 18
         },
         {
-          "name": "DAYLYN UPSHAW",
+          "name": "MALACHI TONEY",
           "yearsWithProgram": 1,
           "experience": 1,
-          "classText": "RS FR",
+          "classText": "SO",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "WR-SL",
@@ -12923,8 +12923,8 @@
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5164365.png",
-          "jersey": 7
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5159175.png",
+          "jersey": 1
         }
       ]
     },
@@ -13218,13 +13218,13 @@
     },
     "transferRate": {
       "overall": {
-        "pct": 14,
-        "count": 3,
+        "pct": 9,
+        "count": 2,
         "starters": 22
       },
       "offense": {
-        "pct": 27,
-        "count": 3,
+        "pct": 18,
+        "count": 2,
         "starters": 11
       },
       "defense": {
@@ -13234,8 +13234,8 @@
       }
     },
     "blueChip": {
-      "pct": 59,
-      "count": 13,
+      "pct": 55,
+      "count": 12,
       "starters": 22
     },
     "blueChipHS": {
@@ -13256,28 +13256,28 @@
     "teamId": "michigan",
     "displayName": "Michigan",
     "abbreviation": "MICH",
-    "scrapedAt": "2026-12-03T11:15:58.542Z",
+    "scrapedAt": "2026-12-10T11:14:21.575Z",
     "quarterback": {
-      "yearsWithProgram": 0,
-      "experience": 0,
-      "starRating": 3,
-      "starRatingHS": 3,
+      "yearsWithProgram": 1,
+      "experience": 1,
+      "starRating": 5,
+      "starRatingHS": 5,
       "playersUsed": [
         {
-          "name": "TOMMY CARR",
-          "yearsWithProgram": 0,
-          "experience": 0,
-          "classText": "FR",
+          "name": "BRYCE UNDERWOOD",
+          "yearsWithProgram": 1,
+          "experience": 1,
+          "classText": "SO",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "QB",
-          "stars": 3,
+          "stars": 5,
           "transferStars": null,
-          "effectiveStars": 3,
+          "effectiveStars": 5,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5269403.png",
-          "jersey": 14
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5141741.png",
+          "jersey": 19
         }
       ]
     },
@@ -13331,25 +13331,25 @@
     },
     "wideReceiver": {
       "yearsWithProgram": 0.3,
-      "experience": 0.3,
+      "experience": 0.7,
       "starRating": 4,
       "starRatingHS": 4,
       "playersUsed": [
         {
-          "name": "TRAVIS JOHNSON",
+          "name": "JJ BUCHANAN",
           "yearsWithProgram": 0,
-          "experience": 0,
-          "classText": "FR",
-          "currentYearTransfer": false,
+          "experience": 1,
+          "classText": "SO/TR",
+          "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "WR-X",
           "stars": 4,
-          "transferStars": null,
+          "transferStars": 4,
           "effectiveStars": 4,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5209314.png",
-          "jersey": 13
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5214557.png",
+          "jersey": 6
         },
         {
           "name": "ANDREW MARSH",
@@ -13386,29 +13386,29 @@
       ]
     },
     "offensiveLine": {
-      "yearsWithProgram": 2.3,
-      "experience": 2.6,
-      "starRating": 3.2,
-      "starRatingHS": 3.2,
+      "yearsWithProgram": 2.1,
+      "experience": 2.4,
+      "starRating": 3.4,
+      "starRatingHS": 3.4,
       "playersUsed": [
         {
-          "name": "EVAN LINK",
-          "yearsWithProgram": 3,
-          "experience": 3,
-          "classText": "RS JR",
+          "name": "BLAKE FRAZIER",
+          "yearsWithProgram": 2,
+          "experience": 2,
+          "classText": "RS SO",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "LT",
-          "stars": 3,
+          "stars": 4,
           "transferStars": null,
-          "effectiveStars": 3,
+          "effectiveStars": 4,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4899479.png",
-          "jersey": 71
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5110462.png",
+          "jersey": 77
         },
         {
-          "name": "NATHAN EFOBI",
+          "name": "EVAN LINK",
           "yearsWithProgram": 3,
           "experience": 3,
           "classText": "RS JR",
@@ -13420,8 +13420,8 @@
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4870717.png",
-          "jersey": 55
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4899479.png",
+          "jersey": 71
         },
         {
           "name": "JAKE GUARNERA",
@@ -13456,7 +13456,7 @@
           "jersey": 70
         },
         {
-          "name": "BLAKE FRAZIER",
+          "name": "ANDREW SPRAGUE",
           "yearsWithProgram": 2,
           "experience": 2,
           "classText": "RS SO",
@@ -13468,8 +13468,8 @@
           "effectiveStars": 4,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5110462.png",
-          "jersey": 77
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5079729.png",
+          "jersey": 54
         }
       ]
     },
@@ -13602,8 +13602,8 @@
       ]
     },
     "secondary": {
-      "yearsWithProgram": 1.8,
-      "experience": 3.3,
+      "yearsWithProgram": 2.8,
+      "experience": 3.5,
       "starRating": 3.8,
       "starRatingHS": 3.8,
       "playersUsed": [
@@ -13656,20 +13656,20 @@
           "jersey": 0
         },
         {
-          "name": "SMITH SNOWDEN",
-          "yearsWithProgram": 0,
-          "experience": 3,
-          "classText": "SR/TR",
-          "currentYearTransfer": true,
+          "name": "ZEKE BERRY",
+          "yearsWithProgram": 4,
+          "experience": 4,
+          "classText": "RS SR",
+          "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "LCB",
           "stars": 4,
-          "transferStars": 4,
+          "transferStars": null,
           "effectiveStars": 4,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4918445.png",
-          "jersey": 3
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4794102.png",
+          "jersey": 10
         }
       ]
     },
@@ -13680,24 +13680,24 @@
         "starters": 22
       },
       "offense": {
-        "pct": 0,
-        "count": 0,
+        "pct": 9,
+        "count": 1,
         "starters": 11
       },
       "defense": {
-        "pct": 36,
-        "count": 4,
+        "pct": 27,
+        "count": 3,
         "starters": 11
       }
     },
     "blueChip": {
-      "pct": 50,
-      "count": 11,
+      "pct": 59,
+      "count": 13,
       "starters": 22
     },
     "blueChipHS": {
-      "pct": 45,
-      "count": 10,
+      "pct": 55,
+      "count": 12,
       "starters": 22
     },
     "_source": {
@@ -13713,28 +13713,28 @@
     "teamId": "michigan-state",
     "displayName": "Michigan State",
     "abbreviation": "MSU",
-    "scrapedAt": "2026-12-03T11:16:03.149Z",
+    "scrapedAt": "2026-12-10T11:14:25.622Z",
     "quarterback": {
-      "yearsWithProgram": 0,
-      "experience": 4,
+      "yearsWithProgram": 2,
+      "experience": 2,
       "starRating": 3,
-      "starRatingHS": 2,
+      "starRatingHS": 3,
       "playersUsed": [
         {
-          "name": "CAM FANCHER",
-          "yearsWithProgram": 0,
-          "experience": 4,
-          "classText": "RS SR/TR",
-          "currentYearTransfer": true,
+          "name": "ALESSIO MILIVOJEVIC",
+          "yearsWithProgram": 2,
+          "experience": 2,
+          "classText": "RS SO",
+          "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "QB",
-          "stars": 2,
-          "transferStars": 3,
+          "stars": 3,
+          "transferStars": null,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": "missing",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4700135.png",
-          "jersey": 2
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5146670.png",
+          "jersey": 11
         }
       ]
     },
@@ -13742,71 +13742,71 @@
       "yearsWithProgram": 0,
       "experience": 4,
       "starRating": 3,
-      "starRatingHS": 3,
+      "starRatingHS": 2,
       "playersUsed": [
         {
-          "name": "JAZIUN PATTERSON",
+          "name": "CAM EDWARDS",
           "yearsWithProgram": 0,
           "experience": 4,
           "classText": "RS SR/TR",
           "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "RB",
-          "stars": 3,
+          "stars": 2,
           "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5081332.png",
-          "jersey": 4
+          "starsImputedHS": "missing",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5086034.png",
+          "jersey": 0
         }
       ]
     },
     "tightEnd": {
-      "yearsWithProgram": 2,
-      "experience": 4,
-      "starRating": 2,
-      "starRatingHS": 2,
-      "playersUsed": [
-        {
-          "name": "KAI RIOS",
-          "yearsWithProgram": 2,
-          "experience": 4,
-          "classText": "RS SR/TR",
-          "currentYearTransfer": false,
-          "olderTransfer": true,
-          "position": "TE",
-          "stars": 2,
-          "transferStars": null,
-          "effectiveStars": 2,
-          "starsImputed": "unrated",
-          "starsImputedHS": "unrated",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5083652.png",
-          "jersey": 88
-        }
-      ]
-    },
-    "wideReceiver": {
       "yearsWithProgram": 1,
-      "experience": 2.7,
-      "starRating": 2.7,
-      "starRatingHS": 2.7,
+      "experience": 1,
+      "starRating": 3,
+      "starRatingHS": 3,
       "playersUsed": [
         {
-          "name": "BRYSON WILLIAMS",
+          "name": "JAYDEN SAVOURY",
           "yearsWithProgram": 1,
           "experience": 1,
           "classText": "RS FR",
           "currentYearTransfer": false,
           "olderTransfer": false,
-          "position": "WR-X",
+          "position": "TE",
           "stars": 3,
           "transferStars": null,
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5211482.png",
-          "jersey": 14
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5214448.png",
+          "jersey": 31
+        }
+      ]
+    },
+    "wideReceiver": {
+      "yearsWithProgram": 1.3,
+      "experience": 3.7,
+      "starRating": 2.3,
+      "starRatingHS": 2.3,
+      "playersUsed": [
+        {
+          "name": "RODNEY BULLARD JR",
+          "yearsWithProgram": 2,
+          "experience": 4,
+          "classText": "RS SR/TR",
+          "currentYearTransfer": false,
+          "olderTransfer": true,
+          "position": "WR-X",
+          "stars": 2,
+          "transferStars": null,
+          "effectiveStars": 2,
+          "starsImputed": "unrated",
+          "starsImputedHS": "unrated",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5260691.png",
+          "jersey": 3
         },
         {
           "name": "FREDRICK MOORE",
@@ -13845,8 +13845,8 @@
     "offensiveLine": {
       "yearsWithProgram": 0.8,
       "experience": 3.6,
-      "starRating": 3,
-      "starRatingHS": 2.6,
+      "starRating": 2.8,
+      "starRatingHS": 2.4,
       "playersUsed": [
         {
           "name": "BEN MURAWSKI",
@@ -13865,20 +13865,20 @@
           "jersey": 75
         },
         {
-          "name": "NICK SHARPE",
-          "yearsWithProgram": 0,
+          "name": "CONNER MOORE",
+          "yearsWithProgram": 2,
           "experience": 4,
           "classText": "RS SR/TR",
-          "currentYearTransfer": true,
-          "olderTransfer": false,
+          "currentYearTransfer": false,
+          "olderTransfer": true,
           "position": "LG",
-          "stars": 3,
-          "transferStars": 3,
-          "effectiveStars": 3,
-          "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4612838.png",
-          "jersey": 52
+          "stars": 2,
+          "transferStars": null,
+          "effectiveStars": 2,
+          "starsImputed": "unrated",
+          "starsImputedHS": "unrated",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5093392.png",
+          "jersey": 58
         },
         {
           "name": "TRENT FRALEY",
@@ -13897,20 +13897,20 @@
           "jersey": 63
         },
         {
-          "name": "LUKA VINCIC",
-          "yearsWithProgram": 2,
+          "name": "NICK SHARPE",
+          "yearsWithProgram": 0,
           "experience": 4,
           "classText": "RS SR/TR",
-          "currentYearTransfer": false,
-          "olderTransfer": true,
+          "currentYearTransfer": true,
+          "olderTransfer": false,
           "position": "RG",
           "stars": 3,
-          "transferStars": null,
+          "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4832828.png",
-          "jersey": 70
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4612838.png",
+          "jersey": 52
         },
         {
           "name": "RAKEEM JOHNSON",
@@ -13932,25 +13932,25 @@
     },
     "defensiveLine": {
       "yearsWithProgram": 0.5,
-      "experience": 3.3,
-      "starRating": 3,
-      "starRatingHS": 2.8,
+      "experience": 3.8,
+      "starRating": 3.3,
+      "starRatingHS": 3,
       "playersUsed": [
         {
-          "name": "MIKESHUN BEELER",
+          "name": "BEN ROBERTS",
           "yearsWithProgram": 2,
-          "experience": 2,
-          "classText": "RS SO",
+          "experience": 4,
+          "classText": "RS SR/TR",
           "currentYearTransfer": false,
-          "olderTransfer": false,
+          "olderTransfer": true,
           "position": "NT",
-          "stars": 3,
+          "stars": 4,
           "transferStars": null,
-          "effectiveStars": 3,
+          "effectiveStars": 4,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5196925.png",
-          "jersey": 52
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4869649.png",
+          "jersey": 55
         },
         {
           "name": "ELI COENEN",
@@ -14003,43 +14003,11 @@
       ]
     },
     "linebacker": {
-      "yearsWithProgram": 0.7,
-      "experience": 3,
-      "starRating": 3.3,
-      "starRatingHS": 3,
+      "yearsWithProgram": 1.7,
+      "experience": 2.7,
+      "starRating": 3.7,
+      "starRatingHS": 3.7,
       "playersUsed": [
-        {
-          "name": "BRADY PRETZLAFF",
-          "yearsWithProgram": 2,
-          "experience": 2,
-          "classText": "RS SO",
-          "currentYearTransfer": false,
-          "olderTransfer": false,
-          "position": "WLB",
-          "stars": 4,
-          "transferStars": null,
-          "effectiveStars": 4,
-          "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5124585.png",
-          "jersey": 45
-        },
-        {
-          "name": "CALEB WHEATLAND",
-          "yearsWithProgram": 0,
-          "experience": 4,
-          "classText": "RS SR/TR",
-          "currentYearTransfer": true,
-          "olderTransfer": false,
-          "position": "MLB",
-          "stars": 2,
-          "transferStars": 3,
-          "effectiveStars": 3,
-          "starsImputed": null,
-          "starsImputedHS": "missing",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4869121.png",
-          "jersey": 44
-        },
         {
           "name": "DION CRAWFORD",
           "yearsWithProgram": 0,
@@ -14055,30 +14023,62 @@
           "starsImputedHS": null,
           "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4870681.png",
           "jersey": 18
+        },
+        {
+          "name": "JORDAN HALL",
+          "yearsWithProgram": 3,
+          "experience": 3,
+          "classText": "SR",
+          "currentYearTransfer": false,
+          "olderTransfer": false,
+          "position": "MLB",
+          "stars": 4,
+          "transferStars": null,
+          "effectiveStars": 4,
+          "starsImputed": null,
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4870737.png",
+          "jersey": 5
+        },
+        {
+          "name": "BRADY PRETZLAFF",
+          "yearsWithProgram": 2,
+          "experience": 2,
+          "classText": "RS SO",
+          "currentYearTransfer": false,
+          "olderTransfer": false,
+          "position": "WLB",
+          "stars": 4,
+          "transferStars": null,
+          "effectiveStars": 4,
+          "starsImputed": null,
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5124585.png",
+          "jersey": 45
         }
       ]
     },
     "secondary": {
-      "yearsWithProgram": 1,
-      "experience": 3,
+      "yearsWithProgram": 0.5,
+      "experience": 3.8,
       "starRating": 3,
-      "starRatingHS": 2.8,
+      "starRatingHS": 2.3,
       "playersUsed": [
         {
-          "name": "AVEON GROSE",
-          "yearsWithProgram": 2,
-          "experience": 4,
-          "classText": "RS SR/TR",
-          "currentYearTransfer": false,
-          "olderTransfer": true,
+          "name": "DEVIN VAUGHT",
+          "yearsWithProgram": 0,
+          "experience": 3,
+          "classText": "RS JR/TR",
+          "currentYearTransfer": true,
+          "olderTransfer": false,
           "position": "SS",
-          "stars": 3,
-          "transferStars": null,
+          "stars": 2,
+          "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4695704.png",
-          "jersey": 30
+          "starsImputedHS": "unrated",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5153819.png",
+          "jersey": 2
         },
         {
           "name": "NIKAI MARTINEZ",
@@ -14097,20 +14097,20 @@
           "jersey": 21
         },
         {
-          "name": "JEREMIAH FAVORITE",
+          "name": "CHARLES BRANTLEY",
           "yearsWithProgram": 0,
-          "experience": 0,
-          "classText": "FR",
-          "currentYearTransfer": false,
+          "experience": 4,
+          "classText": "RS SR/TR",
+          "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "RCB",
-          "stars": 3,
-          "transferStars": null,
+          "stars": 2,
+          "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5290768.png",
-          "jersey": 24
+          "starsImputedHS": "missing",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4431626.png",
+          "jersey": 4
         },
         {
           "name": "TRE BELL",
@@ -14137,24 +14137,24 @@
         "starters": 22
       },
       "offense": {
-        "pct": 55,
-        "count": 6,
+        "pct": 45,
+        "count": 5,
         "starters": 11
       },
       "defense": {
-        "pct": 55,
-        "count": 6,
+        "pct": 64,
+        "count": 7,
         "starters": 11
       }
     },
     "blueChip": {
-      "pct": 5,
-      "count": 1,
+      "pct": 14,
+      "count": 3,
       "starters": 22
     },
     "blueChipHS": {
-      "pct": 5,
-      "count": 1,
+      "pct": 14,
+      "count": 3,
       "starters": 22
     },
     "_source": {
@@ -14170,7 +14170,7 @@
     "teamId": "minnesota",
     "displayName": "Minnesota",
     "abbreviation": "MINN",
-    "scrapedAt": "2026-12-03T11:16:03.878Z",
+    "scrapedAt": "2026-12-10T11:14:26.287Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 2,
@@ -14627,7 +14627,7 @@
     "teamId": "mississippi-state",
     "displayName": "Mississippi State",
     "abbreviation": "MSST",
-    "scrapedAt": "2026-12-03T11:16:33.899Z",
+    "scrapedAt": "2026-12-10T11:14:52.847Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -15084,7 +15084,7 @@
     "teamId": "missouri",
     "displayName": "Missouri",
     "abbreviation": "MIZ",
-    "scrapedAt": "2026-12-03T11:16:34.632Z",
+    "scrapedAt": "2026-12-10T11:14:53.646Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -15541,7 +15541,7 @@
     "teamId": "nc-state",
     "displayName": "NC State",
     "abbreviation": "NCSU",
-    "scrapedAt": "2026-12-03T11:15:48.464Z",
+    "scrapedAt": "2026-12-10T11:14:12.652Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 2,
@@ -15998,7 +15998,7 @@
     "teamId": "nebraska",
     "displayName": "Nebraska",
     "abbreviation": "NEB",
-    "scrapedAt": "2026-12-03T11:16:08.298Z",
+    "scrapedAt": "2026-12-10T11:14:30.411Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -16455,7 +16455,7 @@
     "teamId": "north-carolina",
     "displayName": "North Carolina",
     "abbreviation": "UNC",
-    "scrapedAt": "2026-12-03T11:15:49.433Z",
+    "scrapedAt": "2026-12-10T11:14:13.449Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 0,
@@ -16912,7 +16912,7 @@
     "teamId": "northwestern",
     "displayName": "Northwestern",
     "abbreviation": "NU",
-    "scrapedAt": "2026-12-03T11:16:04.784Z",
+    "scrapedAt": "2026-12-10T11:14:27.107Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -17369,7 +17369,7 @@
     "teamId": "notre-dame",
     "displayName": "Notre Dame",
     "abbreviation": "ND",
-    "scrapedAt": "2026-12-03T11:16:41.798Z",
+    "scrapedAt": "2026-12-10T11:14:59.864Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 2,
@@ -17826,28 +17826,28 @@
     "teamId": "ohio-state",
     "displayName": "Ohio State",
     "abbreviation": "OSU",
-    "scrapedAt": "2026-12-03T11:15:57.690Z",
+    "scrapedAt": "2026-12-10T11:14:20.744Z",
     "quarterback": {
-      "yearsWithProgram": 0,
-      "experience": 0,
-      "starRating": 3,
-      "starRatingHS": 3,
+      "yearsWithProgram": 2,
+      "experience": 2,
+      "starRating": 5,
+      "starRatingHS": 5,
       "playersUsed": [
         {
-          "name": "LUKE FAHEY",
-          "yearsWithProgram": 0,
-          "experience": 0,
-          "classText": "FR",
+          "name": "JULIAN SAYIN",
+          "yearsWithProgram": 2,
+          "experience": 2,
+          "classText": "RS SO",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "QB",
-          "stars": 3,
+          "stars": 5,
           "transferStars": null,
-          "effectiveStars": 3,
+          "effectiveStars": 5,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5214646.png",
-          "jersey": 13
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5079712.png",
+          "jersey": 10
         }
       ]
     },
@@ -17900,10 +17900,10 @@
       ]
     },
     "wideReceiver": {
-      "yearsWithProgram": 1,
-      "experience": 2,
-      "starRating": 4,
-      "starRatingHS": 4,
+      "yearsWithProgram": 0.7,
+      "experience": 2.7,
+      "starRating": 3.7,
+      "starRatingHS": 3.3,
       "playersUsed": [
         {
           "name": "JEREMIAH SMITH",
@@ -17938,26 +17938,26 @@
           "jersey": 3
         },
         {
-          "name": "PHILLIP BELL",
-          "yearsWithProgram": 1,
-          "experience": 1,
-          "classText": "RS FR",
-          "currentYearTransfer": false,
+          "name": "KYLE PARKER",
+          "yearsWithProgram": 0,
+          "experience": 3,
+          "classText": "RS JR/TR",
+          "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "WR-SL",
-          "stars": 4,
-          "transferStars": null,
-          "effectiveStars": 4,
+          "stars": 2,
+          "transferStars": 3,
+          "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5141384.png",
-          "jersey": 7
+          "starsImputedHS": "missing",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4900640.png",
+          "jersey": 5
         }
       ]
     },
     "offensiveLine": {
-      "yearsWithProgram": 2.8,
-      "experience": 2.8,
+      "yearsWithProgram": 2.6,
+      "experience": 2.6,
       "starRating": 3.8,
       "starRatingHS": 3.8,
       "playersUsed": [
@@ -18010,10 +18010,10 @@
           "jersey": 75
         },
         {
-          "name": "GABE VANSICKLE",
-          "yearsWithProgram": 2,
-          "experience": 2,
-          "classText": "RS SO",
+          "name": "JAKE COOK",
+          "yearsWithProgram": 1,
+          "experience": 1,
+          "classText": "RS FR",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "RG",
@@ -18022,8 +18022,8 @@
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5145224.png",
-          "jersey": 58
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5164637.png",
+          "jersey": 76
         },
         {
           "name": "IAN MOORE",
@@ -18116,10 +18116,10 @@
       ]
     },
     "linebacker": {
-      "yearsWithProgram": 1.3,
-      "experience": 1.3,
+      "yearsWithProgram": 0.7,
+      "experience": 1.7,
       "starRating": 4,
-      "starRatingHS": 4,
+      "starRatingHS": 3.7,
       "playersUsed": [
         {
           "name": "RILEY PETTIJOHN",
@@ -18138,20 +18138,20 @@
           "jersey": 5
         },
         {
-          "name": "PAYTON PIERCE",
-          "yearsWithProgram": 2,
-          "experience": 2,
-          "classText": "JR",
-          "currentYearTransfer": false,
+          "name": "CHRISTIAN ALLIEGRO",
+          "yearsWithProgram": 0,
+          "experience": 3,
+          "classText": "SR/TR",
+          "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "MLB",
-          "stars": 4,
-          "transferStars": null,
+          "stars": 3,
+          "transferStars": 4,
           "effectiveStars": 4,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5079667.png",
-          "jersey": 26
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5120968.png",
+          "jersey": 14
         },
         {
           "name": "TARVOS ALFORD",
@@ -18245,18 +18245,18 @@
     },
     "transferRate": {
       "overall": {
-        "pct": 18,
-        "count": 4,
+        "pct": 27,
+        "count": 6,
         "starters": 22
       },
       "offense": {
-        "pct": 9,
-        "count": 1,
+        "pct": 18,
+        "count": 2,
         "starters": 11
       },
       "defense": {
-        "pct": 27,
-        "count": 3,
+        "pct": 36,
+        "count": 4,
         "starters": 11
       }
     },
@@ -18266,8 +18266,8 @@
       "starters": 22
     },
     "blueChipHS": {
-      "pct": 82,
-      "count": 18,
+      "pct": 77,
+      "count": 17,
       "starters": 22
     },
     "_source": {
@@ -18283,7 +18283,7 @@
     "teamId": "oklahoma",
     "displayName": "Oklahoma",
     "abbreviation": "OU",
-    "scrapedAt": "2026-12-03T11:16:35.511Z",
+    "scrapedAt": "2026-12-10T11:14:54.294Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 4,
@@ -18740,7 +18740,7 @@
     "teamId": "oklahoma-state",
     "displayName": "Oklahoma State",
     "abbreviation": "OKST",
-    "scrapedAt": "2026-12-03T11:16:21.784Z",
+    "scrapedAt": "2026-12-10T11:14:42.381Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 2,
@@ -19197,7 +19197,7 @@
     "teamId": "ole-miss",
     "displayName": "Ole Miss",
     "abbreviation": "MISS",
-    "scrapedAt": "2026-12-03T11:16:36.445Z",
+    "scrapedAt": "2026-12-10T11:14:55.090Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 4,
@@ -19654,7 +19654,7 @@
     "teamId": "oregon",
     "displayName": "Oregon",
     "abbreviation": "ORE",
-    "scrapedAt": "2026-12-03T11:16:09.181Z",
+    "scrapedAt": "2026-12-10T11:14:31.207Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 2,
@@ -20111,7 +20111,7 @@
     "teamId": "penn-state",
     "displayName": "Penn State",
     "abbreviation": "PSU",
-    "scrapedAt": "2026-12-03T11:15:56.813Z",
+    "scrapedAt": "2026-12-10T11:14:19.939Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -20568,7 +20568,7 @@
     "teamId": "pittsburgh",
     "displayName": "Pittsburgh",
     "abbreviation": "PITT",
-    "scrapedAt": "2026-12-03T11:15:50.323Z",
+    "scrapedAt": "2026-12-10T11:14:14.305Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -21025,7 +21025,7 @@
     "teamId": "purdue",
     "displayName": "Purdue",
     "abbreviation": "PUR",
-    "scrapedAt": "2026-12-03T11:16:05.741Z",
+    "scrapedAt": "2026-12-10T11:14:27.907Z",
     "quarterback": {
       "yearsWithProgram": 3,
       "experience": 3,
@@ -21075,16 +21075,16 @@
       ]
     },
     "tightEnd": {
-      "yearsWithProgram": 0,
-      "experience": 0,
+      "yearsWithProgram": 3,
+      "experience": 3,
       "starRating": 3,
       "starRatingHS": 3,
       "playersUsed": [
         {
-          "name": "COOPER MCCUTCHAN",
-          "yearsWithProgram": 0,
-          "experience": 0,
-          "classText": "FR",
+          "name": "GEORGE BURHENN",
+          "yearsWithProgram": 3,
+          "experience": 3,
+          "classText": "RS JR",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "TE",
@@ -21093,16 +21093,16 @@
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5281268.png",
-          "jersey": 87
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5075912.png",
+          "jersey": 81
         }
       ]
     },
     "wideReceiver": {
       "yearsWithProgram": 1.3,
-      "experience": 4,
+      "experience": 3.7,
       "starRating": 3.3,
-      "starRatingHS": 3.7,
+      "starRatingHS": 3,
       "playersUsed": [
         {
           "name": "DE'NYLON MORRISSETTE",
@@ -21137,20 +21137,20 @@
           "jersey": 5
         },
         {
-          "name": "XAVIER TOWNSEND",
+          "name": "ASAAD WASEEM",
           "yearsWithProgram": 0,
-          "experience": 4,
-          "classText": "RS SR/TR",
+          "experience": 3,
+          "classText": "RS JR/TR",
           "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "WR-SL",
-          "stars": 4,
+          "stars": 2,
           "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4808767.png",
-          "jersey": 3
+          "starsImputedHS": "missing",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4871062.png",
+          "jersey": 19
         }
       ]
     },
@@ -21243,10 +21243,10 @@
       ]
     },
     "defensiveLine": {
-      "yearsWithProgram": 0.4,
+      "yearsWithProgram": 0.9,
       "experience": 3.3,
-      "starRating": 3,
-      "starRatingHS": 3,
+      "starRating": 3.3,
+      "starRatingHS": 3.3,
       "playersUsed": [
         {
           "name": "CURT NEAL",
@@ -21281,29 +21281,13 @@
           "jersey": 40
         },
         {
-          "name": "KEYSHAWN BURGOS",
-          "yearsWithProgram": 0,
-          "experience": 4,
-          "classText": "RS SR/TR",
-          "currentYearTransfer": true,
-          "olderTransfer": false,
-          "position": "LDE",
-          "stars": 3,
-          "transferStars": 3,
-          "effectiveStars": 3,
-          "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4873443.png",
-          "jersey": 11
-        },
-        {
           "name": "JEREMY LEWIS",
           "yearsWithProgram": 0,
           "experience": 2,
           "classText": "JR/TR",
           "currentYearTransfer": true,
           "olderTransfer": false,
-          "position": "RDE",
+          "position": "LDE",
           "stars": 3,
           "transferStars": null,
           "effectiveStars": 3,
@@ -21311,6 +21295,22 @@
           "starsImputedHS": null,
           "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5376415.png",
           "jersey": 33
+        },
+        {
+          "name": "CJ MADDEN",
+          "yearsWithProgram": 2,
+          "experience": 4,
+          "classText": "RS SR/TR",
+          "currentYearTransfer": false,
+          "olderTransfer": true,
+          "position": "RDE",
+          "stars": 4,
+          "transferStars": null,
+          "effectiveStars": 4,
+          "starsImputed": null,
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4722881.png",
+          "jersey": 8
         }
       ]
     },
@@ -21372,10 +21372,26 @@
     },
     "secondary": {
       "yearsWithProgram": 0.5,
-      "experience": 3.3,
+      "experience": 2.8,
       "starRating": 3,
-      "starRatingHS": 3.3,
+      "starRatingHS": 2.8,
       "playersUsed": [
+        {
+          "name": "JUSTIN DENSON JR",
+          "yearsWithProgram": 0,
+          "experience": 2,
+          "classText": "RS SO/TR",
+          "currentYearTransfer": true,
+          "olderTransfer": false,
+          "position": "SS",
+          "stars": 2,
+          "transferStars": 3,
+          "effectiveStars": 3,
+          "starsImputed": null,
+          "starsImputedHS": "missing",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5141971.png",
+          "jersey": 21
+        },
         {
           "name": "JOHN SLAUGHTER",
           "yearsWithProgram": 0,
@@ -21383,7 +21399,7 @@
           "classText": "SR/TR",
           "currentYearTransfer": true,
           "olderTransfer": false,
-          "position": "SS",
+          "position": "FS",
           "stars": 3,
           "transferStars": 3,
           "effectiveStars": 3,
@@ -21391,22 +21407,6 @@
           "starsImputedHS": null,
           "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4918115.png",
           "jersey": 13
-        },
-        {
-          "name": "JADEN MANGHAM",
-          "yearsWithProgram": 0,
-          "experience": 4,
-          "classText": "RS SR/TR",
-          "currentYearTransfer": true,
-          "olderTransfer": false,
-          "position": "FS",
-          "stars": 4,
-          "transferStars": 3,
-          "effectiveStars": 3,
-          "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4831987.png",
-          "jersey": 2
         },
         {
           "name": "HUDAURI HINES",
@@ -21444,8 +21444,8 @@
     },
     "transferRate": {
       "overall": {
-        "pct": 55,
-        "count": 12,
+        "pct": 50,
+        "count": 11,
         "starters": 22
       },
       "offense": {
@@ -21454,19 +21454,19 @@
         "starters": 11
       },
       "defense": {
-        "pct": 64,
-        "count": 7,
+        "pct": 55,
+        "count": 6,
         "starters": 11
       }
     },
     "blueChip": {
-      "pct": 9,
-      "count": 2,
+      "pct": 14,
+      "count": 3,
       "starters": 22
     },
     "blueChipHS": {
-      "pct": 23,
-      "count": 5,
+      "pct": 18,
+      "count": 4,
       "starters": 22
     },
     "_source": {
@@ -21482,7 +21482,7 @@
     "teamId": "rutgers",
     "displayName": "Rutgers",
     "abbreviation": "RUTG",
-    "scrapedAt": "2026-12-03T11:16:07.414Z",
+    "scrapedAt": "2026-12-10T11:14:29.597Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 2,
@@ -21939,7 +21939,7 @@
     "teamId": "smu",
     "displayName": "SMU",
     "abbreviation": "SMU",
-    "scrapedAt": "2026-12-03T11:15:51.219Z",
+    "scrapedAt": "2026-12-10T11:14:15.122Z",
     "quarterback": {
       "yearsWithProgram": 4,
       "experience": 4,
@@ -22396,7 +22396,7 @@
     "teamId": "south-carolina",
     "displayName": "South Carolina",
     "abbreviation": "SC",
-    "scrapedAt": "2026-12-03T11:16:37.391Z",
+    "scrapedAt": "2026-12-10T11:14:55.930Z",
     "quarterback": {
       "yearsWithProgram": 3,
       "experience": 3,
@@ -22853,7 +22853,7 @@
     "teamId": "stanford",
     "displayName": "Stanford",
     "abbreviation": "STAN",
-    "scrapedAt": "2026-12-03T11:15:52.130Z",
+    "scrapedAt": "2026-12-10T11:14:15.923Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -23310,7 +23310,7 @@
     "teamId": "syracuse",
     "displayName": "Syracuse",
     "abbreviation": "SYR",
-    "scrapedAt": "2026-12-03T11:15:53.081Z",
+    "scrapedAt": "2026-12-10T11:14:16.686Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 4,
@@ -23767,7 +23767,7 @@
     "teamId": "tcu",
     "displayName": "TCU",
     "abbreviation": "TCU",
-    "scrapedAt": "2026-12-03T11:16:22.571Z",
+    "scrapedAt": "2026-12-10T11:14:43.191Z",
     "quarterback": {
       "yearsWithProgram": 1,
       "experience": 1,
@@ -24224,7 +24224,7 @@
     "teamId": "tennessee",
     "displayName": "Tennessee",
     "abbreviation": "TENN",
-    "scrapedAt": "2026-12-03T11:16:38.377Z",
+    "scrapedAt": "2026-12-10T11:14:56.744Z",
     "quarterback": {
       "yearsWithProgram": 1,
       "experience": 1,
@@ -24681,7 +24681,7 @@
     "teamId": "texas",
     "displayName": "Texas",
     "abbreviation": "TEX",
-    "scrapedAt": "2026-12-03T11:16:39.398Z",
+    "scrapedAt": "2026-12-10T11:14:57.564Z",
     "quarterback": {
       "yearsWithProgram": 3,
       "experience": 3,
@@ -25138,7 +25138,7 @@
     "teamId": "texas-am",
     "displayName": "Texas A&M",
     "abbreviation": "TA&M",
-    "scrapedAt": "2026-12-03T11:16:40.136Z",
+    "scrapedAt": "2026-12-10T11:14:58.377Z",
     "quarterback": {
       "yearsWithProgram": 3,
       "experience": 3,
@@ -25595,7 +25595,7 @@
     "teamId": "texas-tech",
     "displayName": "Texas Tech",
     "abbreviation": "TTU",
-    "scrapedAt": "2026-12-03T11:16:23.558Z",
+    "scrapedAt": "2026-12-10T11:14:43.995Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -26052,7 +26052,7 @@
     "teamId": "ucf",
     "displayName": "UCF",
     "abbreviation": "UCF",
-    "scrapedAt": "2026-12-03T11:16:24.693Z",
+    "scrapedAt": "2026-12-10T11:14:44.815Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 4,
@@ -26509,7 +26509,7 @@
     "teamId": "ucla",
     "displayName": "UCLA",
     "abbreviation": "UCLA",
-    "scrapedAt": "2026-12-03T11:16:10.057Z",
+    "scrapedAt": "2026-12-10T11:14:32.040Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -26585,9 +26585,25 @@
     "wideReceiver": {
       "yearsWithProgram": 0,
       "experience": 2.3,
-      "starRating": 3,
+      "starRating": 3.3,
       "starRatingHS": 3,
       "playersUsed": [
+        {
+          "name": "AIDAN MIZELL",
+          "yearsWithProgram": 0,
+          "experience": 3,
+          "classText": "RS JR/TR",
+          "currentYearTransfer": true,
+          "olderTransfer": false,
+          "position": "WR-X",
+          "stars": 2,
+          "transferStars": 4,
+          "effectiveStars": 4,
+          "starsImputed": null,
+          "starsImputedHS": "missing",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4917945.png",
+          "jersey": 1
+        },
         {
           "name": "BRIAN ROWE JR",
           "yearsWithProgram": 0,
@@ -26595,7 +26611,7 @@
           "classText": "SO/TR",
           "currentYearTransfer": true,
           "olderTransfer": false,
-          "position": "WR-X",
+          "position": "WR-Z",
           "stars": 4,
           "transferStars": 3,
           "effectiveStars": 3,
@@ -26603,22 +26619,6 @@
           "starsImputedHS": null,
           "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5209464.png",
           "jersey": 2
-        },
-        {
-          "name": "LANDON ELLIS",
-          "yearsWithProgram": 0,
-          "experience": 3,
-          "classText": "SR/TR",
-          "currentYearTransfer": true,
-          "olderTransfer": false,
-          "position": "WR-Z",
-          "stars": 2,
-          "transferStars": 3,
-          "effectiveStars": 3,
-          "starsImputed": null,
-          "starsImputedHS": "unrated",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5153994.png",
-          "jersey": 11
         },
         {
           "name": "SEMAJ MORGAN",
@@ -26639,42 +26639,42 @@
       ]
     },
     "offensiveLine": {
-      "yearsWithProgram": 0.8,
-      "experience": 3.4,
+      "yearsWithProgram": 0.6,
+      "experience": 3,
       "starRating": 3.2,
       "starRatingHS": 2.6,
       "playersUsed": [
         {
-          "name": "JENSEN SOMERVILLE",
-          "yearsWithProgram": 2,
-          "experience": 2,
-          "classText": "RS SO",
-          "currentYearTransfer": false,
-          "olderTransfer": false,
-          "position": "LT",
-          "stars": 3,
-          "transferStars": null,
-          "effectiveStars": 3,
-          "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5079722.png",
-          "jersey": 66
-        },
-        {
-          "name": "CARTER SWEAZIE",
+          "name": "JORDAN DAVIS",
           "yearsWithProgram": 0,
           "experience": 4,
           "classText": "RS SR/TR",
           "currentYearTransfer": true,
           "olderTransfer": false,
-          "position": "LG",
+          "position": "LT",
           "stars": 2,
           "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": "unrated",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4910848.png",
-          "jersey": 52
+          "starsImputedHS": "missing",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4684008.png",
+          "jersey": 68
+        },
+        {
+          "name": "EUGENE BROOKS",
+          "yearsWithProgram": 1,
+          "experience": 2,
+          "classText": "RS SO/TR",
+          "currentYearTransfer": false,
+          "olderTransfer": true,
+          "position": "LG",
+          "stars": 4,
+          "transferStars": null,
+          "effectiveStars": 4,
+          "starsImputed": null,
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5126563.png",
+          "jersey": 55
         },
         {
           "name": "RILEY ROBELL",
@@ -26693,36 +26693,36 @@
           "jersey": 51
         },
         {
-          "name": "JULIAN ARMELLA",
-          "yearsWithProgram": 2,
-          "experience": 4,
-          "classText": "RS SR/TR",
-          "currentYearTransfer": false,
-          "olderTransfer": true,
-          "position": "RG",
-          "stars": 4,
-          "transferStars": null,
-          "effectiveStars": 4,
-          "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4685242.png",
-          "jersey": 74
-        },
-        {
-          "name": "JORDAN DAVIS",
+          "name": "CARTER SWEAZIE",
           "yearsWithProgram": 0,
           "experience": 4,
           "classText": "RS SR/TR",
           "currentYearTransfer": true,
           "olderTransfer": false,
-          "position": "RT",
+          "position": "RG",
           "stars": 2,
           "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": "missing",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4684008.png",
-          "jersey": 68
+          "starsImputedHS": "unrated",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4910848.png",
+          "jersey": 52
+        },
+        {
+          "name": "JENSEN SOMERVILLE",
+          "yearsWithProgram": 2,
+          "experience": 2,
+          "classText": "RS SO",
+          "currentYearTransfer": false,
+          "olderTransfer": false,
+          "position": "RT",
+          "stars": 3,
+          "transferStars": null,
+          "effectiveStars": 3,
+          "starsImputed": null,
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5079722.png",
+          "jersey": 66
         }
       ]
     },
@@ -26805,20 +26805,20 @@
       "starRatingHS": 3,
       "playersUsed": [
         {
-          "name": "TRENT HENDRICK",
-          "yearsWithProgram": 0,
+          "name": "DONAVYN PELLOT",
+          "yearsWithProgram": 3,
           "experience": 3,
-          "classText": "SR/TR",
-          "currentYearTransfer": true,
+          "classText": "RS JR",
+          "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "WLB",
-          "stars": 2,
+          "stars": 3,
           "transferStars": null,
-          "effectiveStars": 2,
-          "starsImputed": "unrated",
-          "starsImputedHS": "unrated",
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4911930.png",
-          "jersey": 25
+          "effectiveStars": 3,
+          "starsImputed": null,
+          "starsImputedHS": null,
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5102800.png",
+          "jersey": 0
         },
         {
           "name": "SAMMY OMOSIGHO",
@@ -26837,20 +26837,20 @@
           "jersey": 10
         },
         {
-          "name": "DONAVYN PELLOT",
-          "yearsWithProgram": 3,
+          "name": "TRENT HENDRICK",
+          "yearsWithProgram": 0,
           "experience": 3,
-          "classText": "RS JR",
-          "currentYearTransfer": false,
+          "classText": "SR/TR",
+          "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "WLB",
-          "stars": 3,
+          "stars": 2,
           "transferStars": null,
-          "effectiveStars": 3,
-          "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5102800.png",
-          "jersey": 0
+          "effectiveStars": 2,
+          "starsImputed": "unrated",
+          "starsImputedHS": "unrated",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4911930.png",
+          "jersey": 25
         }
       ]
     },
@@ -26944,8 +26944,8 @@
       }
     },
     "blueChip": {
-      "pct": 18,
-      "count": 4,
+      "pct": 23,
+      "count": 5,
       "starters": 22
     },
     "blueChipHS": {
@@ -26966,7 +26966,7 @@
     "teamId": "usc",
     "displayName": "USC",
     "abbreviation": "USC",
-    "scrapedAt": "2026-12-03T11:16:10.964Z",
+    "scrapedAt": "2026-12-10T11:14:32.844Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 4,
@@ -27423,7 +27423,7 @@
     "teamId": "utah",
     "displayName": "Utah",
     "abbreviation": "UTAH",
-    "scrapedAt": "2026-12-03T11:16:25.681Z",
+    "scrapedAt": "2026-12-10T11:14:45.626Z",
     "quarterback": {
       "yearsWithProgram": 1.5,
       "experience": 3,
@@ -27497,26 +27497,26 @@
       ]
     },
     "wideReceiver": {
-      "yearsWithProgram": 0.5,
-      "experience": 3,
+      "yearsWithProgram": 1.2,
+      "experience": 3.7,
       "starRating": 3.7,
       "starRatingHS": 3.3,
       "playersUsed": [
         {
-          "name": "RICKY JOHNSON",
-          "yearsWithProgram": 0,
-          "experience": 2,
-          "classText": "RS SO/TR",
-          "currentYearTransfer": true,
-          "olderTransfer": false,
+          "name": "LARRY SIMMONS",
+          "yearsWithProgram": 2,
+          "experience": 4,
+          "classText": "RS SR/TR",
+          "currentYearTransfer": false,
+          "olderTransfer": true,
           "position": "WR-X",
           "stars": 3,
-          "transferStars": 3,
+          "transferStars": null,
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5132652.png",
-          "jersey": 11
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4685704.png",
+          "jersey": 12
         },
         {
           "name": "BRADEN PEGAN",
@@ -27770,9 +27770,9 @@
     },
     "secondary": {
       "yearsWithProgram": 2.3,
-      "experience": 3.8,
+      "experience": 3.3,
       "starRating": 3.3,
-      "starRatingHS": 3.3,
+      "starRatingHS": 3,
       "playersUsed": [
         {
           "name": "NATE RITCHIE",
@@ -27807,20 +27807,20 @@
           "jersey": 1
         },
         {
-          "name": "ELIJAH REED",
+          "name": "JAMES CHENAULT JR",
           "yearsWithProgram": 0,
-          "experience": 4,
-          "classText": "RS SR/TR",
+          "experience": 2,
+          "classText": "JR/TR",
           "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "RCB",
-          "stars": 3,
+          "stars": 2,
           "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4903471.png",
-          "jersey": 11
+          "starsImputedHS": "missing",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5147164.png",
+          "jersey": 5
         },
         {
           "name": "ELIJAH DAVIS",
@@ -27842,13 +27842,13 @@
     },
     "transferRate": {
       "overall": {
-        "pct": 32,
-        "count": 7,
+        "pct": 27,
+        "count": 6,
         "starters": 22
       },
       "offense": {
-        "pct": 36,
-        "count": 4,
+        "pct": 27,
+        "count": 3,
         "starters": 11
       },
       "defense": {
@@ -27880,7 +27880,7 @@
     "teamId": "vanderbilt",
     "displayName": "Vanderbilt",
     "abbreviation": "VAN",
-    "scrapedAt": "2026-12-03T11:16:40.990Z",
+    "scrapedAt": "2026-12-10T11:14:59.069Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 0,
@@ -28337,7 +28337,7 @@
     "teamId": "virginia",
     "displayName": "Virginia",
     "abbreviation": "UVA",
-    "scrapedAt": "2026-12-03T11:15:54.044Z",
+    "scrapedAt": "2026-12-10T11:14:17.489Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -28794,7 +28794,7 @@
     "teamId": "virginia-tech",
     "displayName": "Virginia Tech",
     "abbreviation": "VT",
-    "scrapedAt": "2026-12-03T11:15:55.014Z",
+    "scrapedAt": "2026-12-10T11:14:18.296Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 2,
@@ -29251,7 +29251,7 @@
     "teamId": "wake-forest",
     "displayName": "Wake Forest",
     "abbreviation": "WAKE",
-    "scrapedAt": "2026-12-03T11:15:55.933Z",
+    "scrapedAt": "2026-12-10T11:14:19.143Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
@@ -29277,16 +29277,16 @@
       ]
     },
     "runningBack": {
-      "yearsWithProgram": 2,
-      "experience": 2,
+      "yearsWithProgram": 0,
+      "experience": 0,
       "starRating": 3,
       "starRatingHS": 3,
       "playersUsed": [
         {
-          "name": "TY CLARK III",
-          "yearsWithProgram": 2,
-          "experience": 2,
-          "classText": "JR",
+          "name": "DEUCE LAWRENCE",
+          "yearsWithProgram": 0,
+          "experience": 0,
+          "classText": "FR",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "RB",
@@ -29295,8 +29295,8 @@
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5186586.png",
-          "jersey": 4
+          "headshotUrl": null,
+          "jersey": 22
         }
       ]
     },
@@ -29381,26 +29381,26 @@
       ]
     },
     "offensiveLine": {
-      "yearsWithProgram": 0.8,
-      "experience": 2,
+      "yearsWithProgram": 0.6,
+      "experience": 2.6,
       "starRating": 3,
-      "starRatingHS": 2.6,
+      "starRatingHS": 2.4,
       "playersUsed": [
         {
-          "name": "ELLIOT DEMAINE",
-          "yearsWithProgram": 1,
-          "experience": 1,
-          "classText": "RS FR",
-          "currentYearTransfer": false,
+          "name": "TOLU OLAJIDE",
+          "yearsWithProgram": 0,
+          "experience": 4,
+          "classText": "RS SR/TR",
+          "currentYearTransfer": true,
           "olderTransfer": false,
           "position": "LT",
-          "stars": 3,
-          "transferStars": null,
+          "stars": 2,
+          "transferStars": 3,
           "effectiveStars": 3,
           "starsImputed": null,
-          "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5294105.png",
-          "jersey": 67
+          "starsImputedHS": "unrated",
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5088234.png",
+          "jersey": 55
         },
         {
           "name": "CLINTON RICHARD",
@@ -29597,8 +29597,8 @@
       ]
     },
     "secondary": {
-      "yearsWithProgram": 1.5,
-      "experience": 2.5,
+      "yearsWithProgram": 1.3,
+      "experience": 2.3,
       "starRating": 3,
       "starRatingHS": 3,
       "playersUsed": [
@@ -29619,10 +29619,10 @@
           "jersey": 5
         },
         {
-          "name": "RUSHAUN TONGUE",
-          "yearsWithProgram": 3,
-          "experience": 3,
-          "classText": "RS JR",
+          "name": "MYLES TURPIN",
+          "yearsWithProgram": 2,
+          "experience": 2,
+          "classText": "JR",
           "currentYearTransfer": false,
           "olderTransfer": false,
           "position": "FS",
@@ -29631,8 +29631,8 @@
           "effectiveStars": 3,
           "starsImputed": null,
           "starsImputedHS": null,
-          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/4954451.png",
-          "jersey": 6
+          "headshotUrl": "https://a.espncdn.com/i/headshots/college-football/players/full/5142237.png",
+          "jersey": 22
         },
         {
           "name": "DEUCE BLADES II",
@@ -29670,13 +29670,13 @@
     },
     "transferRate": {
       "overall": {
-        "pct": 23,
-        "count": 5,
+        "pct": 27,
+        "count": 6,
         "starters": 22
       },
       "offense": {
-        "pct": 36,
-        "count": 4,
+        "pct": 45,
+        "count": 5,
         "starters": 11
       },
       "defense": {
@@ -29708,7 +29708,7 @@
     "teamId": "washington",
     "displayName": "Washington",
     "abbreviation": "WASH",
-    "scrapedAt": "2026-12-03T11:16:11.919Z",
+    "scrapedAt": "2026-12-10T11:14:33.507Z",
     "quarterback": {
       "yearsWithProgram": 2,
       "experience": 2,
@@ -30165,7 +30165,7 @@
     "teamId": "west-virginia",
     "displayName": "West Virginia",
     "abbreviation": "WVU",
-    "scrapedAt": "2026-12-03T11:16:26.617Z",
+    "scrapedAt": "2026-12-10T11:14:46.429Z",
     "quarterback": {
       "yearsWithProgram": 1,
       "experience": 1,
@@ -30622,7 +30622,7 @@
     "teamId": "wisconsin",
     "displayName": "Wisconsin",
     "abbreviation": "WIS",
-    "scrapedAt": "2026-12-03T11:15:59.386Z",
+    "scrapedAt": "2026-12-10T11:14:22.390Z",
     "quarterback": {
       "yearsWithProgram": 0,
       "experience": 3,
